@@ -6,4 +6,4 @@ Courses are listed below by platform. Each course has its own folder, with mater
 
 ## DataTalks.Club
 
-- [Production AI Agents for Generative Media](./genmediaagents-course/) — coursework and experiment results, starting with the Week 1 GPU Media Worker assignment.
+- [Production AI Agents for Generative Media](./genmediagents-course/) — coursework and experiment results, starting with the Week 1 GPU Media Worker assignment.
