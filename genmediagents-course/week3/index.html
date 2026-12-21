@@ -227,7 +227,7 @@ against individual gift descriptions and visual restrictions.</p>
 <strong class="gold">QUALITY LIMIT REACHED</strong>
 <p>The measured approval rate was 10%, below the predefined
 40% minimum. The experiment stopped after the first batch.
-The remaining 175 orders were not submitted.</p>
+The remaining 175 orders were not submitted during this initial run. They were subsequently completed in a separate experiment using revised prompts.</p>
 </div>
 
 <p>The 40% threshold was selected as an exploratory minimum
@@ -235,7 +235,7 @@ for this pilot. Continuing a large batch with a substantially
 lower approval rate would produce too many unusable assets.</p>
 </div>
 
-<h2>03 / Interactive illustration review</h2>
+<h2>03 / AI Judge — Detailed review of 10 illustrations</h2>
 <p>Select an illustration to inspect the AI judge's verdict.
 Click the image to enlarge it.</p>
 
@@ -514,5 +514,6 @@ init().catch(e=>{
  $('status').textContent='Loading error: '+e.message;
 });
 </script>
+<script src="media-explorer.js?v=2"></script>
 </body>
 </html>
