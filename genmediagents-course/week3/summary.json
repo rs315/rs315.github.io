@@ -1,14 +1,15 @@
 {
   "records": 200,
-  "completed_records": 25,
-  "outcome": "acceptance_rate_below_minimum",
+  "completed_records": 200,
+  "outcome": "completed_in_two_phases_after_initial_quality_stop",
   "job_ids": [
     "aijob-e00mqc2dxs8t6yr957",
-    "aijob-e00eybr1hmypbx60mh"
+    "aijob-e00eybr1hmypbx60mh",
+    "aijob-e00hc46j9tgcccb6dk"
   ],
   "peak_parallel_jobs": 1,
-  "actual_wall_min": 20.333,
-  "total_cost_usd": 0.21203,
+  "actual_wall_min": 57.226,
+  "total_cost_usd": 0.336079,
   "accepted_illustrations": 1,
   "reviewed_illustrations": 10,
   "completed_before_interruption": [

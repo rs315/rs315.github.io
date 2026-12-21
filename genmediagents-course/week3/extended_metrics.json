@@ -1,0 +1,16 @@
+{
+  "illustrations": 200,
+  "personalized_audio": 200,
+  "audio_seconds": 1404.2,
+  "ai_video_clips": 20,
+  "audio_job_id": "aijob-e00k69yhrz3mf5zvst",
+  "video_job_id": "aijob-e00hgch3856wyzcbnq",
+  "initial_phase_records": 25,
+  "followup_phase_records": 175,
+  "initial_stop_reason": "acceptance_rate_below_minimum",
+  "reviewed_illustrations": 10,
+  "unreviewed_illustrations": 190,
+  "assumed_gpu_hourly_rate": 0.85,
+  "illustration_cost_method": "Job submission to completion or cancellation, plus judge fees",
+  "audio_and_video_excluded_from_q3": true
+}
