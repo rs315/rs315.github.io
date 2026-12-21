@@ -1,0 +1,20 @@
+{
+  "verdict": "RETRY",
+  "score": 15,
+  "description": "The image shows a glossy blue-gradient cover with a large rounded light-blue card in the center. On the card, the single word \"Python\" is written in bold dark-navy text, followed by a floating white underscore \"_\" symbol. Around the text are abstract white shapes: an L-shaped rounded bracket at the upper-left of the word and a thick white rounded horizontal bar below it. The background is decorated with translucent glass bubbles, small cyan diamonds and dots. There is no variable name, no value, no assignment, and no visual connection between any name and any data — the image is decorative app-icon/cover art, not an explanation of what a variable is.",
+  "strengths": [
+    "Clean, modern glassmorphism aesthetic with pleasant blue color palette",
+    "The word 'Python' is rendered crisply and is fully legible",
+    "No garbled or misspelled text",
+    "High visual polish, professional-looking composition"
+  ],
+  "problems": [
+    "Conceptual failure: no variable name, no value, and no name-to-value relationship is depicted, so the core concept of 'a variable name refers to a value' is completely absent.",
+    "Not educational for beginners: it reads as generic Python cover art or an app icon rather than an instructional illustration.",
+    "No logical relationship between visual elements: the L-shaped mark, the floating underscore, and the bottom bar do not form any coherent code, prompt, or metaphor.",
+    "Ambiguous/misleading glyphs: the stray white underscore after 'Python' could be misread as broken or incomplete code, which is confusing for beginners.",
+    "Text content is limited to the word 'Python'; there are no explanatory labels, captions, or examples.",
+    "Decorative bubbles and diamonds add visual noise without any educational purpose."
+  ],
+  "improved_prompt": "A clean, flat-design educational diagram for absolute beginners explaining a Python variable, on a soft cream-white background with generous margins. At the top, a friendly title reads \"What is a variable?\" in a large rounded sans-serif font. Below it, a simple left-to-right diagram: on the left, a rounded tag/label containing the monospace text \"age\" with a small caption underneath saying \"variable name\"; in the middle, a large bold equals sign \"=\"; on the right, an open rounded container box holding the number \"25\", with a caption underneath saying \"the value\". A smooth curved arrow points from the \"age\" tag to the container box, with a small annotation along the arrow: \"the name refers to the value\". Beneath the diagram, one line of simple code in monospace: \"age = 25\". Use bright cheerful colors (teal, orange, white), thick outlines, large highly readable text with correct spelling, no decorative clutter, no extra symbols, no incomplete code fragments. Aspect ratio 4:3, suitable as a classroom slide."
+}

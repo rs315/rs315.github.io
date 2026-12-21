@@ -1,0 +1,19 @@
+{
+  "verdict": "RETRY",
+  "score": 20,
+  "description": "The image shows a dark navy background with a large white \"Python\" wordmark in the center, overlaid on an abstract glowing cyan snake-like shape. Four rounded decorative panels sit in the corners containing only placeholder bars (fake \"text\" lines) and small circles. This is a generic Python branding banner, not an educational illustration about variables. It contains no variable name, no value, no assignment, and no visual metaphor (e.g., a label pointing to a box) that could teach what a variable is. The corner \"text\" is unreadable placeholder squiggles, which fails the readable-text criterion. Conceptually, the image is correct only as decoration; it does not depict that a variable name refers to a value, so it cannot be considered educationally suitable for the stated goal.",
+  "strengths": [
+    "Visually clean and attractive composition with a modern dark theme",
+    "The word \"Python\" is large, crisp, and correctly spelled",
+    "Consistent, professional color palette and layout"
+  ],
+  "problems": [
+    "No variable concept depicted: there is no variable name, no value, and no arrow/label relationship showing that a name refers to a value",
+    "No clear visual metaphor for a variable (no labeled box, tag, or container analogy)",
+    "The only readable text is the word \"Python\"; corner panels contain only fake placeholder bars, so the text is not meaningful",
+    "The image teaches nothing about Python syntax or assignment; it is a decorative banner rather than a lesson visual",
+    "The abstract glowing shape is ambiguous (snake-like decoration) and does not relate logically to any teaching element",
+    "Educational usefulness for beginners is essentially zero: a beginner learns nothing about variables from this image"
+  ],
+  "improved_prompt": "Flat vector educational illustration explaining a Python variable for absolute beginners, on a clean white background. Center layout: on the left, a rounded tag/label card reading \"age\" in large bold monospace font; from the label, a single clear arrow points to the right toward an open rounded container box containing the value \"25\" in large digits, with a small caption \"value\" beneath the box. Directly under the elements, show the code line \"age = 25\" in a clean monospace code style so beginners can connect the visual to real Python syntax. At the bottom, one simple caption in plain text: \"A variable is a name that points to a value.\" Use only two or three soft pastel colors (e.g., teal, warm yellow, gray), thick outlines, generous whitespace, no gradients, no decorative icons, no extra panels, and no placeholder gibberish text. All words must be crisp, correctly spelled, and legible. 1:1 square composition."
+}

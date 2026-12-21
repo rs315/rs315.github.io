@@ -1,0 +1,19 @@
+{
+  "verdict": "RETRY",
+  "score": 15,
+  "description": "The image shows a dark navy, tech-styled poster. In the top-left corner there are two lines of title text: \"Varitable\" in light blue and \"Pychon\" in darker blue — both are misspelled (\"Variable\" and \"Python\" are intended). The center is dominated by a large glowing circle with a teal-to-blue gradient, containing a blue and yellow curved shape that resembles a distorted question mark rather than the actual two-snake Python logo. Decorative orbital rings, dots, and sparkles surround the circle. In the bottom-left there are abstract blocky shapes, and in the bottom-right there are faint UI-like bars with dots and tiny illegible glyph fragments (\"S\", \"N\", \"2\", \"4\", \"0\"). Crucially, the image contains no variable name, no value, no arrow or binding relationship, no assignment statement, and no code — nothing that visually explains what a Python variable is.",
+  "strengths": [
+    "Attractive, polished color palette (deep navy background with teal-blue glow) that is visually appealing",
+    "Good contrast and large, easily readable title typography",
+    "Clean, uncluttered overall composition with a clear focal point"
+  ],
+  "problems": [
+    "Both key terms are misspelled: the title reads \"Varitable\" instead of \"Variable\" and \"Pychon\" instead of \"Python\" — unacceptable for beginner education",
+    "The central blue-and-yellow shape is an ambiguous distorted question mark, not the Python logo and not any variable metaphor; a question mark suggests \"unknown\", which is misleading since a variable holds a definite value",
+    "The core concept is entirely absent: there is no variable name, no value, no arrow/pointer showing that a name refers to a value, and no assignment such as x = 5",
+    "No Python syntax or code appears anywhere, so nothing teaches the name = value pattern",
+    "The bottom-left blocky shapes and bottom-right bars with stray glyphs (\"S\", \"N\", \"2\", \"4\", \"0\") are meaningless decorative filler that adds confusion",
+    "There is no logical relationship between the visual elements; the illustration is a decorative Python-themed poster, not a teaching diagram"
+  ],
+  "improved_prompt": "Flat vector educational illustration for absolute Python beginners, clean white background, generous margins, minimal style with only blue, orange, and dark gray colors. At the top, a bold dark-navy sans-serif title reading exactly \"Variables in Python\" (spell every word correctly). Below the title, a clear labeled diagram: on the left, one rounded rectangular box with the label \"age\" written on it; a solid black arrow points from this box to a second rounded rectangular box on the right containing the number \"25\". Beneath the diagram, a small light-gray code panel showing one line of monospaced code: age = 25, with the equals sign highlighted in orange. Under the code, one short caption in plain text: \"A variable is a name that points to a value.\" Absolutely no gibberish text, no misspellings, no abstract decorative shapes, no question marks, no watermarks; every letter and symbol must be legible and correctly spelled."
+}

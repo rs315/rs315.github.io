@@ -1,0 +1,92 @@
+{
+  "generator": "Z-Image-Turbo",
+  "judge": "zai-org/GLM-5.3-Flash",
+  "images": 10,
+  "before_average": 16.1,
+  "after_average": 83.1,
+  "improvement_points": 67.0,
+  "before_pass": 0,
+  "after_pass": 8,
+  "results": [
+    {
+      "image": "image_01.png",
+      "before": 20,
+      "after": 68,
+      "improvement": 48,
+      "verdict_before": "RETRY",
+      "verdict_after": "RETRY"
+    },
+    {
+      "image": "image_02.png",
+      "before": 15,
+      "after": 90,
+      "improvement": 75,
+      "verdict_before": "RETRY",
+      "verdict_after": "PASS"
+    },
+    {
+      "image": "image_03.png",
+      "before": 20,
+      "after": 88,
+      "improvement": 68,
+      "verdict_before": "RETRY",
+      "verdict_after": "PASS"
+    },
+    {
+      "image": "image_04.png",
+      "before": 15,
+      "after": 92,
+      "improvement": 77,
+      "verdict_before": "RETRY",
+      "verdict_after": "PASS"
+    },
+    {
+      "image": "image_05.png",
+      "before": 20,
+      "after": 84,
+      "improvement": 64,
+      "verdict_before": "RETRY",
+      "verdict_after": "PASS"
+    },
+    {
+      "image": "image_06.png",
+      "before": 15,
+      "after": 65,
+      "improvement": 50,
+      "verdict_before": "RETRY",
+      "verdict_after": "RETRY"
+    },
+    {
+      "image": "image_07.png",
+      "before": 12,
+      "after": 90,
+      "improvement": 78,
+      "verdict_before": "RETRY",
+      "verdict_after": "PASS"
+    },
+    {
+      "image": "image_08.png",
+      "before": 12,
+      "after": 88,
+      "improvement": 76,
+      "verdict_before": "RETRY",
+      "verdict_after": "PASS"
+    },
+    {
+      "image": "image_09.png",
+      "before": 15,
+      "after": 84,
+      "improvement": 69,
+      "verdict_before": "RETRY",
+      "verdict_after": "PASS"
+    },
+    {
+      "image": "image_10.png",
+      "before": 17,
+      "after": 82,
+      "improvement": 65,
+      "verdict_before": "RETRY",
+      "verdict_after": "PASS"
+    }
+  ]
+}

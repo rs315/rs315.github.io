@@ -1,0 +1,20 @@
+{
+  "verdict": "RETRY",
+  "score": 20,
+  "description": "The image shows a glossy 3D illustration: a large white rounded panel in the center with the word \"Python\" in bold dark blue letters, standing above a light-blue circular podium with an abstract blue S-shaped squiggle on top. Four white rounded-square icons float around it: a speech bubble with horizontal placeholder lines (top-left), a chat bubble containing a plus symbol (top-right), a dollar sign \"$\" (bottom-left), and a browser window with three dots (bottom-right). The background is soft blue with scattered decorative dots. Critically, despite the stated topic (a Python variable), the image contains no variable name, no value, no assignment, and no name-to-value relationship. It is generic Python branding, not a variable lesson. The dollar sign is actively misleading, since \"$\" is not part of Python variable syntax. The icons are decorative and logically unrelated to the concept. Rendering quality is high and the text \"Python\" is spelled correctly, but visual polish cannot compensate for the complete absence of the target concept.",
+  "strengths": [
+    "Clean, modern 3D rendering with no visual artifacts or glitches",
+    "The word 'Python' is large, correctly spelled, and highly readable",
+    "Consistent, pleasing soft-blue color palette with clear contrast",
+    "Simple uncluttered composition with generous whitespace"
+  ],
+  "problems": [
+    "Conceptual failure: the illustration does not depict a variable at all — there is no variable name, no value, and no arrow or relationship connecting a name to a value",
+    "No educational metaphor: the podium with an abstract squiggle suggests 'Python as a language', not 'a variable referring to a value'",
+    "The icons (speech bubble, plus symbol, browser window) are generic decoration with no logical connection to the variable concept",
+    "The dollar sign icon is misleading: '$' is not Python syntax, and beginners may wrongly infer variables are written with '$'",
+    "No code, no explanatory text, and no readable teaching content beyond the single word 'Python'",
+    "Functions as generic Python marketing art rather than an instructional illustration for beginners"
+  ],
+  "improved_prompt": "A clean flat vector educational illustration teaching what a Python variable is, designed for absolute beginners, on a white background with a soft pastel blue palette. Left side: a friendly open storage box with a name tag on the front reading \"age\"; a small floating label above it says \"variable name\". Inside the box sits a bright card displaying the number 25; a small floating label says \"value\". Right side: a dark rounded code-editor panel showing one line of code in clean monospace font: age = 25, with the word \"age\" colored orange and the number \"25\" colored green. A bold curved arrow connects the word \"age\" in the code to the box, showing that the variable name refers to the stored value. A short caption at the bottom in a friendly sans-serif font reads: \"A variable is a name that points to a value.\" Absolutely no dollar signs, no snakes, no unrelated icons or decorative bubbles; all text spelled exactly as specified; generous whitespace; consistent flat modern style; no other numbers or code lines anywhere in the image."
+}

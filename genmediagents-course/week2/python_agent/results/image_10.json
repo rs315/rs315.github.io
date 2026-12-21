@@ -1,0 +1,19 @@
+{
+  "verdict": "RETRY",
+  "score": 17,
+  "description": "The illustration shows a dark navy background decorated with scattered circles and spheres of various sizes and shades of blue. In the center, a large glowing light-blue sphere rests on a glowing elliptical platform. Inside the sphere is a bold, rounded blue glyph that resembles a rotated letter \"P\" (it could easily be misread as an \"e\" or a \"£\" sign). In the upper-right area, a white arrow points diagonally down-left toward the main sphere. In the lower-right corner there is a white abstract shape resembling a deformed paper airplane or cursor. There is no readable text anywhere in the image: no variable name, no value, no assignment operator, no label, and no depiction of a name-to-value relationship. The composition reads as a decorative \"P\" logo poster rather than an educational diagram about Python variables.",
+  "strengths": [
+    "Clean, modern flat design with pleasant color palette and strong contrast between the glowing sphere and the dark background.",
+    "No garbled or misspelled text (because there is no text at all).",
+    "Visually polished rendering with soft glow and depth effects."
+  ],
+  "problems": [
+    "The core concept is absent: no variable name, no value, and no arrow or label showing that a name refers to a value.",
+    "The central glyph is ambiguous - it can be read as a rotated 'P', an 'e', or a '£', so it does not clearly identify Python or any variable.",
+    "The white arrow has no defined meaning: it points at the sphere, but nothing explains what it is labeling or connecting.",
+    "The white shape in the lower-right corner is ambiguous and looks like a rendering artifact rather than a meaningful element.",
+    "Completely missing text makes it impossible for a beginner to connect the picture to actual Python syntax such as 'age = 25'.",
+    "The image reads as a branding/logo poster, not as a teaching diagram; the decorative bubbles add nothing conceptually."
+  ],
+  "improved_prompt": "Educational flat vector diagram explaining a Python variable for absolute beginners, on a clean white background. Layout: at the top, one line of monospaced Python code reads exactly \"age = 25\", with \"age\" in blue, \"=\" in dark gray, and \"25\" in orange. Below the code, a single bold blue arrow connects two elements: on the left, a rounded blue name tag labeled \"age\" with the caption \"variable name\" underneath; on the right, an orange rounded rectangle drawn like an open storage box containing the large number \"25\", with the caption \"value\" underneath. The arrow is labeled \"refers to\" in small dark text. Use friendly rounded shapes, soft shadows, clear sans-serif labels, high contrast, no decorative clutter, no other text or symbols, centered balanced composition, 16:9."
+}

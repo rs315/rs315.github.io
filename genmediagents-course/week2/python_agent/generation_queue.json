@@ -1,0 +1,92 @@
+[
+  {
+    "image": "image_01.png",
+    "original_score": 20,
+    "prompt": "A clean flat vector educational illustration teaching what a Python variable is, designed for absolute beginners, on a white background with a soft pastel blue palette. Left side: a friendly open storage box with a name tag on the front reading \"age\"; a small floating label above it says \"variable name\". Inside the box sits a bright card displaying the number 25; a small floating label says \"value\". Right side: a dark rounded code-editor panel showing one line of code in clean monospace font: age = 25, with the word \"age\" colored orange and the number \"25\" colored green. A bold curved arrow connects the word \"age\" in the code to the box, showing that the variable name refers to the stored value. A short caption at the bottom in a friendly sans-serif font reads: \"A variable is a name that points to a value.\" Absolutely no dollar signs, no snakes, no unrelated icons or decorative bubbles; all text spelled exactly as specified; generous whitespace; consistent flat modern style; no other numbers or code lines anywhere in the image.",
+    "seed": 42,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  },
+  {
+    "image": "image_02.png",
+    "original_score": 15,
+    "prompt": "Flat vector educational illustration for absolute Python beginners, clean white background, generous margins, minimal style with only blue, orange, and dark gray colors. At the top, a bold dark-navy sans-serif title reading exactly \"Variables in Python\" (spell every word correctly). Below the title, a clear labeled diagram: on the left, one rounded rectangular box with the label \"age\" written on it; a solid black arrow points from this box to a second rounded rectangular box on the right containing the number \"25\". Beneath the diagram, a small light-gray code panel showing one line of monospaced code: age = 25, with the equals sign highlighted in orange. Under the code, one short caption in plain text: \"A variable is a name that points to a value.\" Absolutely no gibberish text, no misspellings, no abstract decorative shapes, no question marks, no watermarks; every letter and symbol must be legible and correctly spelled.",
+    "seed": 43,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  },
+  {
+    "image": "image_03.png",
+    "original_score": 20,
+    "prompt": "Flat vector educational illustration explaining a Python variable for absolute beginners, on a clean white background. Center layout: on the left, a rounded tag/label card reading \"age\" in large bold monospace font; from the label, a single clear arrow points to the right toward an open rounded container box containing the value \"25\" in large digits, with a small caption \"value\" beneath the box. Directly under the elements, show the code line \"age = 25\" in a clean monospace code style so beginners can connect the visual to real Python syntax. At the bottom, one simple caption in plain text: \"A variable is a name that points to a value.\" Use only two or three soft pastel colors (e.g., teal, warm yellow, gray), thick outlines, generous whitespace, no gradients, no decorative icons, no extra panels, and no placeholder gibberish text. All words must be crisp, correctly spelled, and legible. 1:1 square composition.",
+    "seed": 44,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  },
+  {
+    "image": "image_04.png",
+    "original_score": 15,
+    "prompt": "A clean, flat-design educational diagram for absolute beginners explaining a Python variable, on a soft cream-white background with generous margins. At the top, a friendly title reads \"What is a variable?\" in a large rounded sans-serif font. Below it, a simple left-to-right diagram: on the left, a rounded tag/label containing the monospace text \"age\" with a small caption underneath saying \"variable name\"; in the middle, a large bold equals sign \"=\"; on the right, an open rounded container box holding the number \"25\", with a caption underneath saying \"the value\". A smooth curved arrow points from the \"age\" tag to the container box, with a small annotation along the arrow: \"the name refers to the value\". Beneath the diagram, one line of simple code in monospace: \"age = 25\". Use bright cheerful colors (teal, orange, white), thick outlines, large highly readable text with correct spelling, no decorative clutter, no extra symbols, no incomplete code fragments. Aspect ratio 4:3, suitable as a classroom slide.",
+    "seed": 45,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  },
+  {
+    "image": "image_05.png",
+    "original_score": 20,
+    "prompt": "Flat vector educational illustration for absolute Python beginners, clean and uncluttered, light cream background. Left side: a white rounded code card showing one line of monospace code: \"age = 42\", where the variable name \"age\" is orange and the value \"42\" is also orange with a matching underline; the equals sign is dark gray. Right side: the same orange color fills a simple open cardboard box (a storage box metaphor) containing one big wooden block with the number \"42\" printed on it. A bold orange arrow labeled \"stores\" curves from the word \"age\" in the code card to the box, showing the name points to the value. Under the illustration, one short caption in a friendly sans-serif font: \"A variable is a name that points to a value.\" Minimal flat design, consistent two-accent color palette (orange and blue), generous whitespace, crisp correct lettering, no extra symbols, no logos, no typos.",
+    "seed": 46,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  },
+  {
+    "image": "image_06.png",
+    "original_score": 15,
+    "prompt": "Educational flat vector illustration for absolute Python beginners explaining what a variable is, on a clean white background. At the top, a simple rounded code card styled like a mini code editor contains one clearly legible line of monospace code: name = \"Alice\" — with 'name' in blue and \"Alice\" in orange, correctly spelled. Below the card, a visual metaphor: on the left, a friendly rounded paper label/tag showing the word 'name'; on the right, a bright rounded storage box containing the text value \"Alice\". A bold, clear arrow points from the label to the box, with a small caption on the arrow reading 'stores'. Use a simple, friendly flat design with a soft blue and orange palette, generous spacing, crisp readable text, and minimal decoration. Do not include the Python logo, snakes, glowing sci-fi effects, or any other text or code beyond the single line shown. The image must clearly communicate: the variable name refers to / stores a value.",
+    "seed": 47,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  },
+  {
+    "image": "image_07.png",
+    "original_score": 12,
+    "prompt": "Educational flat vector illustration for absolute Python beginners, clean light background, landscape 16:9. Topic: \"a Python variable is a name that refers to a value\". Layout: on the left, a rounded rectangle card with the label \"age\" written in a monospace code font, dark navy text, styled like a variable name; a bold curved arrow points from this card to the right, ending at a bright orange rounded box clearly labeled with the number 25, representing the stored value. Above the diagram, display the exact code line \"age = 25\" in a monospace font: \"age\" in blue, \"=\" in gray, \"25\" in orange — spell every word exactly as specified, no invented characters. Below the diagram, one short caption in clean sans-serif: \"A variable is a label that points to a value.\" Style: friendly textbook infographic, soft shadows, rounded corners, consistent palette of navy, blue, orange and white, generous white space, high-contrast legible typography. Strictly forbid gibberish letters, misspellings, placeholder bars, and decorative filler text; every text element must be real, correctly spelled English. Do not include the Python logo or any extra decorative tech elements.",
+    "seed": 48,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  },
+  {
+    "image": "image_08.png",
+    "original_score": 12,
+    "prompt": "Flat vector educational illustration teaching what a Python variable is, for absolute beginners, on a clean white background. Layout: on the left, a rounded blue name tag containing the monospace text \"age\"; a curved arrow labeled in small text \"refers to\" points rightward from the tag to a rounded rectangle box on the right styled as a small open-top container, with the large bold value \"25\" inside it. Directly below, one caption line in readable sans-serif: age = 25. Use a calm blue-and-white palette, generous margins, crisp legible typography, simple flat shading, no extra decorations, no other icons or text.",
+    "seed": 49,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  },
+  {
+    "image": "image_09.png",
+    "original_score": 15,
+    "prompt": "Flat vector educational illustration for absolute Python beginners, clean white background, minimal modern style, NO logos, no cursors, no decorative clutter. Center: one simple rectangular storage box drawn with a soft blue outline, containing the large clearly readable number 12. A small rounded name tag is attached to the top-left of the box with the label \"age\" in dark text. Above the box, one line of monospaced code text: age = 12. A thin arrow points from the word \"age\" to the box. Below the box, one short caption in plain sans-serif text: \"A variable is a name that points to a stored value.\" High contrast, large legible fonts, perfect spelling, simple two-color palette (blue and orange), everything cleanly labeled and pedagogically clear.",
+    "seed": 50,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  },
+  {
+    "image": "image_10.png",
+    "original_score": 17,
+    "prompt": "Educational flat vector diagram explaining a Python variable for absolute beginners, on a clean white background. Layout: at the top, one line of monospaced Python code reads exactly \"age = 25\", with \"age\" in blue, \"=\" in dark gray, and \"25\" in orange. Below the code, a single bold blue arrow connects two elements: on the left, a rounded blue name tag labeled \"age\" with the caption \"variable name\" underneath; on the right, an orange rounded rectangle drawn like an open storage box containing the large number \"25\", with the caption \"value\" underneath. The arrow is labeled \"refers to\" in small dark text. Use friendly rounded shapes, soft shadows, clear sans-serif labels, high contrast, no decorative clutter, no other text or symbols, centered balanced composition, 16:9.",
+    "seed": 51,
+    "size": "1024x1024",
+    "num_inference_steps": 9,
+    "guidance_scale": 0
+  }
+]

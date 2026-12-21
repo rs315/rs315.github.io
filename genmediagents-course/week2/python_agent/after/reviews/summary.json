@@ -1,0 +1,208 @@
+{
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "generator": "Z-Image-Turbo",
+  "total": 10,
+  "passed": 8,
+  "retry": 2,
+  "average_score": 83.1,
+  "reviews": [
+    {
+      "image": "image_01.png",
+      "verdict": "RETRY",
+      "score": 68,
+      "description": "The illustration shows a two-part layout on a white background. On the right is a large dark-navy rounded rectangle containing a single line of code, \"age = 25\", with syntax-highlighting colors (orange variable name, white equals sign, green number). On the left is an open blue storage box with a white card sticking out showing the number \"25\", and a white name tag on the front reading \"age\". Two small rounded label bubbles are present: \"variable\" sits on/above the box lid, and \"value\" floats in the space between the box and the code card, not clearly attached to anything. A black curved arrow starts near the code card and points toward the box. A bold caption at the bottom reads: \"A variable is a name that points to a value.\"",
+      "strengths": [
+        "Correct, valid Python syntax: 'age = 25' with proper syntax-highlighting colors (orange name, white '=', green value).",
+        "Classic, beginner-friendly box-with-name-tag metaphor; the box's name tag 'age' matches the variable name in the code, and the card inside shows '25', reinforcing the name→value mapping.",
+        "The number 25 appears consistently in both the code and the card, helping beginners connect code to the visual model.",
+        "All text is legible and the bottom caption states the core concept in one sentence.",
+        "Clean, friendly flat-vector style with high contrast, appropriate for absolute beginners."
+      ],
+      "problems": [
+        "The dark code card is massively oversized: more than half of it is empty navy space below the single code line, which looks like a layout error and is a distracting visual defect.",
+        "The 'value' label bubble floats in empty space between the box and the code card; it does not clearly point at the card showing '25', so the viewer cannot tell what it labels (logical relationship ambiguity).",
+        "The arrowhead lands on the box lid rather than on the '25' card, leaving unclear what exactly is being pointed at.",
+        "Minor metaphor inconsistency: the caption says a variable 'points to' a value, while the visual uses the containment metaphor (a box holding a card). Either metaphor is fine alone, but mixing them slightly weakens clarity.",
+        "The 'variable' label sits ambiguously on the lid/edge rather than clearly identifying the whole box."
+      ],
+      "improved_prompt": "Educational illustration for absolute beginners explaining a Python variable, flat vector style, clean white background, square format. LEFT: a friendly open blue storage box seen in slight three-quarter view; a white name tag on the front of the box reads \"age\"; inside the box stands a white card showing the bold number \"25\". Two small rounded label bubbles with thin clear pointer lines: one labeled \"variable\" attached to the box itself, one labeled \"value\" attached directly to the card \"25\". RIGHT: a compact dark navy rounded code card just large enough for one line of code — \"age = 25\" — rendered in monospaced font with \"age\" in orange, \"=\" in white, and \"25\" in green, matching the style of the number on the card; no oversized empty space around the code. One smooth dark curved arrow leads from the code card to the card \"25\" inside the box, showing that the code stores the value 25 in the box named age. Bottom caption in bold dark blue sans-serif: \"A variable is a labeled box that stores a value.\" Balanced composition, generous margins, consistent colors, readable text only as specified, no extra text, no watermarks, no visual clutter."
+    },
+    {
+      "image": "image_02.png",
+      "verdict": "PASS",
+      "score": 90,
+      "description": "The illustration is a clean, minimalist slide-style graphic on a white background. At the top, the bold dark-navy title \"Variables in Python\" appears on two lines. In the center, two rounded rectangles with thin light outlines sit side by side: the left box contains the word \"age\" and the right box contains the number \"25\", both in large bold dark-navy text. A thick dark-navy arrow points horizontally from the \"age\" box toward the \"25\" box, visually representing the name referring to the value. Below, a light-gray rounded panel contains the code line \"age = 25\" (with \"age\" and \"25\" highlighted in orange and \"=\" in dark navy) followed by the caption \"A variable is a name that points to a value.\" The arrow direction correctly matches Python's reference model (the name points to the value), the code is valid Python, and the diagram, code, and caption are mutually consistent and beginner-friendly.",
+      "strengths": [
+        "Conceptually correct: the arrow runs from the variable name (age) to the value (25), matching Python's name-points-to-object model, and the caption states this explicitly.",
+        "Strong bridge between abstraction and syntax: the diagram (age → 25) is directly mirrored by the real code line (age = 25), helping beginners connect the visual metaphor to actual Python.",
+        "Coherent, logical structure: title → diagram → code → definition, each element reinforcing the same single idea.",
+        "Clean, uncluttered layout with clear visual hierarchy and consistent color coding (navy for text, orange for code tokens).",
+        "All text is readable and meaningful; 'age = 25' is valid Python and 'age' is a valid identifier, so no misleading syntax or concepts are present."
+      ],
+      "problems": [
+        "The two boxes are unlabeled; a beginner must infer that the left box represents the variable name and the right box the value (the caption partially compensates, but small labels such as 'name' and 'value' would make it fully self-explanatory).",
+        "The image appears slightly soft/blurry (low resolution or compression), although all text remains legible.",
+        "The two nearly identical boxes could weakly suggest a symmetric 'equals' relationship rather than a one-directional name-to-value reference; the arrow mitigates but does not fully eliminate this risk."
+      ],
+      "improved_prompt": "Create a high-resolution, crisp educational illustration for absolute Python beginners, flat minimalist vector style on a plain white background. Title at the top in bold dark navy: \"Variables in Python\". In the center, draw two rounded rectangles side by side: above the left box add a small gray uppercase label \"NAME\", and inside the box place the word \"age\" in bold dark navy monospace-style text; above the right box add a small gray uppercase label \"VALUE\", and inside the box place the number \"25\" in the same bold dark navy style. Draw a single thick dark navy arrow pointing horizontally from the left (name) box to the right (value) box. Below, add a light gray rounded panel containing the code line \"age = 25\" in a monospace font, with \"age\" and \"25\" in orange and \"=\" in dark navy, followed by the caption \"A variable is a name that points to a value.\" in dark gray. Ensure sharp, readable typography, generous margins, balanced spacing, consistent colors, and no extra decorative elements."
+    },
+    {
+      "image": "image_03.png",
+      "verdict": "PASS",
+      "score": 88,
+      "description": "The illustration shows two rounded rectangles side by side on a white background. The left pale-yellow box contains the word \"age\" in bold dark letters; a short dark arrow points from it to the right box, which contains the large number \"25\" with the smaller label \"value\" underneath. Below the diagram, the code line \"age = 25\" is displayed in large text, and at the bottom a caption reads: \"A variable is a name that points to a value.\" The arrow direction (name → value) is conceptually correct and consistent with the caption. The code snippet is valid Python, and the diagram-to-code mapping is clear and reinforcing for beginners. The layout is minimal and uncluttered. Minor issues: the left box lacks a parallel \"name\" label (the right box is labeled \"value\"), and the whole image is rendered somewhat soft/blurry, reducing crispness. These are small flaws that do not mislead the learner, so the image is educationally suitable.",
+      "strengths": [
+        "Conceptually correct: the arrow goes from the variable name 'age' to the value '25', matching the caption 'A variable is a name that points to a value'",
+        "Includes a valid, real Python statement (age = 25) that directly mirrors the diagram, reinforcing the concept in two complementary ways",
+        "Clear, simple visual metaphor (name box → value box) appropriate for absolute beginners",
+        "All text is legible and meaningful; no misleading syntax or invented code",
+        "Clean, uncluttered layout with a consistent pastel color scheme"
+      ],
+      "problems": [
+        "The image is noticeably soft/blurry, so edges and text lack crispness",
+        "Asymmetry in labeling: the right box has a 'value' label but the left box has no 'name' label, which could leave the role of the left box slightly less explicit",
+        "The mint-green accent edge on the right box is a small stylistic distraction, though harmless"
+      ],
+      "improved_prompt": "Minimalist flat-vector educational illustration for absolute Python beginners, sharp focus, crisp edges, white background. Two rounded rectangles side by side: the left pale-yellow box shows the bold lowercase word \"age\" with a small label \"name\" beneath it; a bold dark arrow points from the left box to the right box; the right pale-yellow box with a thin teal border shows the large bold number \"25\" with a small label \"value\" beneath it. Centered below the diagram, clean sans-serif code text: \"age = 25\". At the bottom, a small caption reads: \"A variable is a name that points to a value.\" Soft pastel color palette, high-contrast dark slate text, generous spacing, no extra decorations or shadows."
+    },
+    {
+      "image": "image_04.png",
+      "verdict": "PASS",
+      "score": 92,
+      "description": "The illustration shows a friendly, minimal diagram titled \"What is a variable?\" Two rounded white boxes with teal borders are connected by a large \"=\" sign. The left box contains the word \"age\" in teal and is labeled underneath as \"variable name\"; the right box contains \"25\" in orange and is labeled \"the value\". A hand-drawn curved arrow arcs from the left box to the right box, annotated with the phrase \"the name refers to the value\". At the bottom, the actual Python statement \"age = 25\" is shown in code-style text. This is conceptually correct for Python: the variable name refers to (is bound to) a value, the arrow direction matches that mental model, and the code line is valid Python syntax. The visual metaphor (name box → value box) is clear, well-labeled, uncluttered, and appropriate for absolute beginners. All text is legible with no garbled words or distracting artifacts.",
+      "strengths": [
+        "Conceptually correct model: a variable name refers to a value, and the arrow direction (name → value) matches the annotation 'the name refers to the value'",
+        "Both components are explicitly labeled ('variable name' and 'the value'), reinforcing the mapping for beginners",
+        "Includes real, valid Python syntax ('age = 25') so learners connect the diagram to actual code",
+        "Clean, uncluttered layout with strong color contrast (teal for the name, orange for the value) that aids visual separation",
+        "Friendly rounded typography and simple two-box metaphor are appropriate for absolute beginners",
+        "No misleading syntax, no garbled or unreadable text, no distracting visual defects"
+      ],
+      "problems": [
+        "The standalone '=' sign between the two boxes could be misread by novices as mathematical equality rather than assignment, though the code line 'age = 25' below largely mitigates this.",
+        "The arrow's tail starts slightly above the 'age' box rather than visually touching it, making the start point marginally ambiguous.",
+        "The diagram shows the '=' as a connector between concepts but does not explicitly mention that '=' in Python is an assignment operator (a minor missed teaching opportunity, not an error)."
+      ],
+      "improved_prompt": "N/A — image passes; no revision needed."
+    },
+    {
+      "image": "image_05.png",
+      "verdict": "PASS",
+      "score": 84,
+      "description": "The illustration shows a clean, flat-design layout on a pale cream background. In the upper left, a white rounded card contains the code line \"age = 42\": \"age\" and \"42\" are rendered in orange, the \"=\" sign in dark navy, and there is a decorative orange underline beneath the \"42\". From the card's right edge, a thick orange curved arrow arcs down and to the right, ending in an arrowhead just above an open cardboard box drawn in warm orange tones. Inside the box sits a light tan cube displaying \"42\" in large brown digits. At the bottom, a bold navy caption reads: \"A variable is a name that points to a value.\" The image is free of garbled text, artifacts, or clutter, and it uses a consistent orange/navy palette that visually ties the code tokens (\"age\", \"42\") to the value shown in the box.",
+      "strengths": [
+        "Conceptually sound core message: the caption 'A variable is a name that points to a value' states the correct Python mental model (a name is associated with a value), not the misleading 'variable stores a value' phrasing.",
+        "The code shown, 'age = 42', is valid, correctly spaced Python syntax with a legal identifier and an integer literal; nothing in the image misrepresents the language.",
+        "Strong, logical visual chain: code card → curved arrow → box containing the value 42, so the assignment statement is explicitly connected to its concrete outcome.",
+        "Consistent color coding reinforces the mapping: orange is used for both 'age' and '42' in the code and for the value in the box, visually linking name and value; navy is used for the operator and the explanatory caption.",
+        "Appropriate for absolute beginners: minimal elements, everyday box metaphor, friendly rounded shapes, high contrast, and plain-language caption.",
+        "No rendering defects: all text is legible and correctly spelled, the arrow has a clear head, and the composition is uncluttered."
+      ],
+      "problems": [
+        "Mixed metaphor: the caption states the reference-model idea ('a name points to a value'), but the arrow points to the BOX rather than to the value inside it, visually implying the classic 'variable = container that stores a value' model, which subtly conflicts with the caption's wording for Python semantics.",
+        "The arrowhead lands on the box's opening, not on the '42' cube, so the 'points to a value' relationship stated in the caption is not depicted literally.",
+        "The orange underline beneath '42' in the code card serves no pedagogical purpose and could confuse beginners (it resembles a hyperlink or special notation, neither of which is Python syntax).",
+        "No explicit labels ('variable', 'value') map the visual elements to the terms used in the caption, leaving beginners to infer the mapping themselves.",
+        "Large empty upper and left margins make the composition slightly unbalanced, though this is only cosmetic."
+      ],
+      "improved_prompt": "Flat vector educational illustration for absolute Python beginners, clean minimal style, pale cream background. Top-left: a white rounded card showing the valid Python assignment \"age = 42\" in a clear sans-serif font — \"age\" in orange, \"=\" in dark navy, \"42\" in orange, with NO underline or extra decoration. From the word \"age\", one smooth orange arrow curves to the right and points DIRECTLY at a large numeral \"42\" (shown on a small cube) sitting inside an open cardboard box. Add two small clear labels: a tag reading \"variable name\" attached to the word \"age\", and a tag reading \"value\" attached to the \"42\" cube, so the picture explicitly matches the caption. Bottom: bold dark-navy caption \"A variable is a name that points to a value.\" Consistent palette (orange, navy, cream), generous margins, no extra text, no watermarks, no syntax errors."
+    },
+    {
+      "image": "image_06.png",
+      "verdict": "RETRY",
+      "score": 65,
+      "description": "The illustration has two stacked sections on a white background. The top section is a large rounded card (light-blue outline) containing a single line of code: \"name = Alice\", with \"name\" in bold blue, \"=\" in dark navy, and \"Alice\" in bold orange. The lower half of this card is empty white space. The bottom section is a concept diagram: on the left, a white pill-shaped tag outlined in light blue containing the word \"name\" in bold dark blue; a bold dark-blue arrow points rightward from the tag to a cartoon 3D storage box (light-blue lid, medium-blue front, darker-blue side) with the word \"Alice\" in bold dark blue printed on its front face. The intended meaning — the variable name \"name\" refers to a box holding the value \"Alice\" — is clear, and the design is clean, readable, and free of distracting artifacts. However, the code shown, name = Alice, is not valid Python: a text value must be written as a string with quotation marks (name = \"Alice\"), otherwise running it raises a NameError. For absolute beginners, who typically copy examples verbatim, this is a genuinely misleading syntax detail, and the box also displays \"Alice\" without quotes, reinforcing the mistake.",
+      "strengths": [
+        "Clear, classic metaphor: a pill/tag labeled with the variable name pointing via an arrow to a box that holds the value, correctly showing that a name refers to a value",
+        "Strong logical connection between the code line at the top and the name→box diagram below, so beginners can map syntax to meaning",
+        "All text is large, crisp, readable and free of typos",
+        "Color coding distinguishes the variable name (blue) from the value (orange) in the code line, aiding recognition",
+        "Clean flat design with no visual noise, clutter, or rendering defects"
+      ],
+      "problems": [
+        "Misleading Python syntax: the code reads name = Alice without quotation marks; as a text value it must be name = \"Alice\", otherwise the line raises a NameError and teaches beginners that strings need no quotes",
+        "The value inside the box also lacks quotation marks, reinforcing the same syntax error in the visual part of the explanation",
+        "Color inconsistency between code and diagram: 'Alice' is orange in the code line but dark blue inside the box, weakening the visual link between the value in the code and the value in the box",
+        "The top card is much taller than its content requires, leaving a large empty area that unbalances the composition (minor)",
+        "No hint that '=' means assignment rather than mathematical equality, a common beginner confusion (missed opportunity rather than an error)"
+      ],
+      "improved_prompt": "Educational illustration explaining a Python variable for absolute beginners, flat friendly cartoon style, white background, two vertically stacked sections. TOP: a light-blue rounded rectangle card containing one line of Python code in a clear monospace font: name = \"Alice\" — the word 'name' in bright blue, the '=' sign in dark navy, and the string value \"Alice\" including its double quotation marks in orange. The card should be only tall enough to comfortably frame the code line, with balanced padding and no large empty areas. BOTTOM: a concept diagram on the same white background. On the left, a rounded pill-shaped tag outlined in light blue with the word 'name' in bold dark blue. A single bold dark-blue arrow points rightward from the tag. On the right, a friendly 3D storage box with a lid (light-blue top, medium-blue front, darker-blue sides) with the text \"Alice\" including its double quotation marks in orange on its front face, matching the orange value in the code above. The arrow must clearly communicate that the variable name refers to the box holding the value. Large readable text, exact spelling, correct Python syntax, no extra labels, captions, watermarks or decorations, no gradients or shadows, generous margins, nothing cropped."
+    },
+    {
+      "image": "image_07.png",
+      "verdict": "PASS",
+      "score": 90,
+      "description": "The illustration contains three stacked elements on a white background. (1) Top: the valid Python statement \"age = 25\" rendered in large friendly type, with \"age\" in blue, \"=\" in gray, and \"25\" in orange. (2) Middle: a diagram consisting of a white rounded card containing the word \"age\" in dark navy, a bold dark arrow pointing rightward, and an orange rounded card containing the number \"25\" in white. (3) Bottom: the caption \"A variable is a label that points to a value.\" The color coding (blue for the name, orange for the value) visually links the code line to the diagram cards, and the arrow direction (name → value) correctly reflects Python's name-binding/reference semantics. There is no misleading syntax, no box-container metaphor (which would be less accurate for Python), and no invented or confusing elements. Only minor issue: the rendering is slightly soft/blurry and the caption's line break is a bit awkward, but all text remains fully legible and nothing misleads.",
+      "strengths": [
+        "Conceptually correct: the arrow runs from the variable name 'age' to the value '25', accurately modeling Python's name-binds-to-value semantics, and the caption states this explicitly",
+        "Excellent visual metaphor: 'label pointing to value' is beginner-friendly and more accurate for Python than a 'box containing a value' metaphor",
+        "Smart color coding (blue 'age' and orange '25' in the code line matching the card colors below) helps beginners connect the syntax to the diagram",
+        "Valid, realistic Python syntax ('age = 25') with no misleading constructs; no quotes around the integer, no invented keywords",
+        "Clean, uncluttered layout with a plain-language caption that reinforces the visual message; minimal risk of distraction"
+      ],
+      "problems": [
+        "Slight blurriness / low resolution in the rendering, though all text remains readable",
+        "The caption line break ('that points / to a value.') is slightly awkward, a purely cosmetic issue"
+      ],
+      "improved_prompt": "A clean, flat-design educational diagram on a plain white background teaching Python variables to absolute beginners, crisp high-resolution vector style. At the top, the valid Python code line \"age = 25\": the word \"age\" in bold rounded bright blue, the \"=\" in neutral gray, the number \"25\" in bold vivid orange. Below, a diagram: on the left, a white rounded-corner card with a soft drop shadow containing the word \"age\" in dark navy; a thick dark navy arrow points horizontally right from this card toward an orange rounded-corner card containing the number \"25\" in large bold white text. Color-code consistently: blue always marks the variable name \"age\", orange always marks the value 25, matching the colors in the code line above. At the bottom, one line of gray caption text: \"A variable is a label that points to a value.\" Generous white space, minimal decoration, sharp legible typography, no watermark, no extra objects."
+    },
+    {
+      "image": "image_08.png",
+      "verdict": "PASS",
+      "score": 88,
+      "description": "The illustration shows a clean, minimal diagram on a white background. On the left, a light-blue rounded rectangle contains the bold word \"age\". A dark-blue arrow points from this label toward the right, where a rounded-square container drawn with a dark-blue outline holds the large numeral \"25\"; the container has a lighter-blue open lid on top, visually reading as a box holding a value. Below the diagram, bold dark-blue text reads \"age = 25\". Conceptually, the arrow correctly runs from the variable name to the value, which matches Python's model (a name refers to a value), and the code line is valid, correctly formatted Python. The box metaphor is a standard, beginner-friendly way to introduce variables, and the diagram and code line reinforce each other. The rendering is slightly soft/blurry at the edges, but all text remains legible and no misleading syntax or concepts are present.",
+      "strengths": [
+        "Conceptually correct: the arrow flows from the variable name \"age\" to the box containing 25, accurately showing that a name refers to a value",
+        "Clear, familiar box/container metaphor that beginners easily grasp",
+        "The supporting code line \"age = 25\" uses valid, correctly written Python assignment syntax",
+        "Diagram and code complement each other, reinforcing the concept of assignment",
+        "Simple two-color palette, legible bold text, and uncluttered layout with no distracting elements"
+      ],
+      "problems": [
+        "Slight overall softness/blur in the rendering makes shape edges less crisp than ideal",
+        "The open lid of the box is slightly ambiguous and could be misread as a separate object; a closed box would be cleaner",
+        "No explicit labels such as 'variable name' and 'value' to make the metaphor explicit for absolute beginners"
+      ],
+      "improved_prompt": "A clean, flat educational diagram on a white background teaching Python variables to beginners. On the left, a light-blue rounded rectangle label contains the word \"age\" in bold dark-blue text. A dark-blue arrow points horizontally from this label to the right, toward an open, rounded-square box drawn with a thick dark-blue outline; inside the box, the large bold numeral \"25\" is centered, with a slightly lighter-blue open lid on top suggesting a container holding a value. Below the diagram, centered bold dark-blue text reads: age = 25. Crisp vector-style rendering, high contrast, generous white margins, no extra text, no decorations, accurate Python assignment syntax."
+    },
+    {
+      "image": "image_09.png",
+      "verdict": "PASS",
+      "score": 84,
+      "description": "The illustration shows, from top to bottom: (1) a code line \"age = 12\" with \"age\" and \"=\" in dark navy and \"12\" in orange; (2) a blue-outlined container/box with a small rounded tab on its upper-left labeled \"age\" (navy), and a large orange \"12\" drawn inside the box body; (3) a short vertical line rising from the top center of the box's lid that stops without connecting to anything; (4) a caption reading \"A variable is a name that points to a stored value.\" The color coding (navy = name, orange = value) visually links the code tokens to the corresponding parts of the box diagram. The rendering is somewhat soft/blurry overall.",
+      "strengths": [
+        "Conceptually correct: the name 'age' is attached as a label to a container holding the value 12, accurately conveying that a variable name refers to a stored value.",
+        "Uses valid, realistic Python syntax ('age = 12') with no misleading constructs; the assignment statement matches the diagram exactly.",
+        "Effective color coding: navy 'age' in the code matches the navy 'age' tab, and orange '12' in the code matches the orange '12' inside the box, reinforcing the name–value link.",
+        "The labeled-box metaphor is one of the clearest and most beginner-friendly ways to explain variables.",
+        "Text is minimal, legible, and pedagogically useful: the caption reinforces the core idea in one simple sentence.",
+        "Uncluttered layout with a clear top-to-bottom reading flow: code → box → explanation."
+      ],
+      "problems": [
+        "A short vertical line rises from the top of the box but connects to nothing; it reads like an antenna or an unfinished pointer/arrow meant to link the code to the box, which can confuse beginners.",
+        "The image is noticeably soft/blurry with slightly ragged edges (AI-rendering artifacts), reducing crispness of the shapes and lines.",
+        "Minor metaphor inconsistency: the caption says the name 'points to' a value, but the visual metaphor is a labeled box rather than a pointing arrow — conceptually acceptable but slightly mismatched with the wording."
+      ],
+      "improved_prompt": "Clean flat vector-style educational illustration on a plain white background, crisp sharp lines, no blur. Top: the Python code line \"age = 12\" in a friendly sans-serif monospace-style font, with \"age\" in dark navy, \"=\" in dark navy, and \"12\" in bright orange. Below the code, a clearly drawn vertical arrow (with arrowhead) pointing from the code line down to a labeled storage box. The box is a simple blue-outlined rectangle with a small tab label on its upper-left reading \"age\" in navy; inside the box, the value \"12\" is written in bright orange, matching the orange \"12\" in the code. No stray lines, antennas, or unfinished elements. Bottom caption in clean dark-gray text: \"A variable is a name that refers to the value stored in the box.\" Simple, high-contrast, beginner-friendly infographic style with generous spacing."
+    },
+    {
+      "image": "image_10.png",
+      "verdict": "PASS",
+      "score": 82,
+      "description": "The illustration shows a beginner-level explanation of a Python variable assignment. At the top, the code line \"age = 25\" is rendered in large rounded lettering: \"age\" in blue, \"=\" in dark navy gray, and \"25\" in orange. Below the code, a thick blue horizontal connector bar spans the width of the diagram and splits into two downward-pointing arrows. The left arrow points to a solid blue rounded pill containing the white text \"age\", with the gray caption \"variable name\" underneath. The right arrow points to an orange open-box/container shape containing the orange numeral \"25\", with the white caption \"value\" inside the box. The color coding creates an explicit visual mapping: the blue token \"age\" in the code corresponds to the blue \"variable name\" pill, and the orange token \"25\" corresponds to the orange \"value\" box. The statement is syntactically valid Python, the metaphor (a named label versus a container holding a value) is conceptually sound, and all text is legible. Minor weaknesses: the connector bar floats between the code and the two elements without a clearly visible origin (it does not visibly emerge from the \"=\" sign), the rounded cap at the connector's left end next to the left arrow reads as a dangling line end, the whole image is slightly soft/blurry as if upscaled, and the diagram decomposes the statement into name and value without an explicit \"name refers to value\" arrow. These are presentational issues, not conceptual errors, so the image remains educationally suitable for absolute beginners.",
+      "strengths": [
+        "Conceptually correct: the assignment 'age = 25' is valid Python and is decomposed into a 'variable name' (blue pill with 'age') and a 'value' (orange box with '25'), matching Python's name-versus-value distinction.",
+        "Clear color coding: blue for the name and orange for the value is used consistently in both the code line and the diagram elements, helping beginners map tokens to concepts.",
+        "Readable, meaningful labels: 'variable name' and 'value' captions are legible and use beginner-appropriate vocabulary.",
+        "Simple, uncluttered layout with a conventional box metaphor for the value and a label pill for the name; no misleading syntax or concepts are present."
+      ],
+      "problems": [
+        "The blue connector bar floats between the code and the diagram elements; its origin (presumably the '=' sign) is not visually established, so the arrows' logical source is ambiguous.",
+        "The rounded cap at the left end of the connector, sitting right beside the downward arrow to the 'age' pill, looks like a dangling loose line end rather than a deliberate branch.",
+        "The image is slightly soft/blurry with fuzzy edges, as if upscaled, reducing overall crispness.",
+        "The diagram decomposes the statement into 'variable name' and 'value' but does not explicitly show that the name refers to the value (no arrow from the name pill toward the value box)."
+      ],
+      "improved_prompt": "A clean, flat vector-style educational diagram for absolute Python beginners, on a plain white background, crisp edges, high resolution. At the top center, show the Python statement: age = 25 — the word \"age\" in bright blue bold rounded sans-serif, the equals sign \"=\" in dark gray, and the number \"25\" in bold orange, all on one line as valid Python code. Directly below, from the \"=\" sign, draw a dark gray connector that splits into two labeled branches: (1) a blue arrow curving down and to the left, ending at a solid blue rounded pill shape containing the white text \"age\", with a dark gray caption \"variable name\" below the pill; (2) an orange arrow curving down and to the right, ending at an orange open box/container containing the orange numeral \"25\", with a white caption \"value\" inside the box below the numeral. Add a thin blue arrow pointing from the blue \"age\" pill toward the orange box to show that the variable name refers to the value. Keep the layout symmetrical, uncluttered, with generous white space, consistent flat colors, and no extra decorative elements."
+    }
+  ]
+}

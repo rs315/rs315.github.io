@@ -1,0 +1,19 @@
+{
+  "verdict": "RETRY",
+  "score": 12,
+  "description": "The image shows a single abstract icon centered on a white background with a soft pale-blue circular glow. The main element is a thick, gradient-blue curvy shape resembling a stylized \"2\" or an open S-shaped loop. To its upper right is a solid blue downward-pointing arrow with a curved tail. A soft blue elliptical shadow sits beneath the shape. There is no text anywhere in the image, no label, no value, no \"=\" sign, and no representation of a container or name. The graphic reads as a generic \"refresh/repeat\" style app icon, not as an educational diagram about Python variables.",
+  "strengths": [
+    "Clean, professional flat design with a soft blue palette and pleasant gradient.",
+    "Uncluttered composition: one focal shape, one arrow, soft shadow, no visual noise or rendering artifacts.",
+    "The arrow glyph is unambiguous and clearly rendered as an arrow."
+  ],
+  "problems": [
+    "Conceptual failure: the image contains no variable name and no value, so it cannot express that a variable name refers to a value.",
+    "No clear visual metaphor: the central squiggle is an abstract icon with no connection to variables, assignment, or named storage.",
+    "Ambiguous logical relationship: the downward arrow points vaguely toward a meaningless abstract shape, so no 'name points to value' relationship is readable.",
+    "No text at all: there is nothing readable, no Python statement like age = 25, no labels, so beginners gain no information.",
+    "Risk of being misleading: the icon resembles a 'reload/refresh' symbol, which is unrelated to variables and could confuse beginners.",
+    "Educational usefulness is essentially zero; the aesthetic quality alone does not satisfy the purpose."
+  ],
+  "improved_prompt": "Flat vector educational illustration teaching what a Python variable is, for absolute beginners, on a clean white background. Layout: on the left, a rounded blue name tag containing the monospace text \"age\"; a curved arrow labeled in small text \"refers to\" points rightward from the tag to a rounded rectangle box on the right styled as a small open-top container, with the large bold value \"25\" inside it. Directly below, one caption line in readable sans-serif: age = 25. Use a calm blue-and-white palette, generous margins, crisp legible typography, simple flat shading, no extra decorations, no other icons or text."
+}

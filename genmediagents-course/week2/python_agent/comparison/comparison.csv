@@ -1,0 +1,11 @@
+image,before,after,improvement,verdict_before,verdict_after
+image_01.png,20,68,48,RETRY,RETRY
+image_02.png,15,90,75,RETRY,PASS
+image_03.png,20,88,68,RETRY,PASS
+image_04.png,15,92,77,RETRY,PASS
+image_05.png,20,84,64,RETRY,PASS
+image_06.png,15,65,50,RETRY,RETRY
+image_07.png,12,90,78,RETRY,PASS
+image_08.png,12,88,76,RETRY,PASS
+image_09.png,15,84,69,RETRY,PASS
+image_10.png,17,82,65,RETRY,PASS

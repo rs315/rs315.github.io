@@ -1,0 +1,18 @@
+{
+  "verdict": "PASS",
+  "score": 90,
+  "description": "The illustration is a clean, minimalist slide-style graphic on a white background. At the top, the bold dark-navy title \"Variables in Python\" appears on two lines. In the center, two rounded rectangles with thin light outlines sit side by side: the left box contains the word \"age\" and the right box contains the number \"25\", both in large bold dark-navy text. A thick dark-navy arrow points horizontally from the \"age\" box toward the \"25\" box, visually representing the name referring to the value. Below, a light-gray rounded panel contains the code line \"age = 25\" (with \"age\" and \"25\" highlighted in orange and \"=\" in dark navy) followed by the caption \"A variable is a name that points to a value.\" The arrow direction correctly matches Python's reference model (the name points to the value), the code is valid Python, and the diagram, code, and caption are mutually consistent and beginner-friendly.",
+  "strengths": [
+    "Conceptually correct: the arrow runs from the variable name (age) to the value (25), matching Python's name-points-to-object model, and the caption states this explicitly.",
+    "Strong bridge between abstraction and syntax: the diagram (age → 25) is directly mirrored by the real code line (age = 25), helping beginners connect the visual metaphor to actual Python.",
+    "Coherent, logical structure: title → diagram → code → definition, each element reinforcing the same single idea.",
+    "Clean, uncluttered layout with clear visual hierarchy and consistent color coding (navy for text, orange for code tokens).",
+    "All text is readable and meaningful; 'age = 25' is valid Python and 'age' is a valid identifier, so no misleading syntax or concepts are present."
+  ],
+  "problems": [
+    "The two boxes are unlabeled; a beginner must infer that the left box represents the variable name and the right box the value (the caption partially compensates, but small labels such as 'name' and 'value' would make it fully self-explanatory).",
+    "The image appears slightly soft/blurry (low resolution or compression), although all text remains legible.",
+    "The two nearly identical boxes could weakly suggest a symmetric 'equals' relationship rather than a one-directional name-to-value reference; the arrow mitigates but does not fully eliminate this risk."
+  ],
+  "improved_prompt": "Create a high-resolution, crisp educational illustration for absolute Python beginners, flat minimalist vector style on a plain white background. Title at the top in bold dark navy: \"Variables in Python\". In the center, draw two rounded rectangles side by side: above the left box add a small gray uppercase label \"NAME\", and inside the box place the word \"age\" in bold dark navy monospace-style text; above the right box add a small gray uppercase label \"VALUE\", and inside the box place the number \"25\" in the same bold dark navy style. Draw a single thick dark navy arrow pointing horizontally from the left (name) box to the right (value) box. Below, add a light gray rounded panel containing the code line \"age = 25\" in a monospace font, with \"age\" and \"25\" in orange and \"=\" in dark navy, followed by the caption \"A variable is a name that points to a value.\" in dark gray. Ensure sharp, readable typography, generous margins, balanced spacing, consistent colors, and no extra decorative elements."
+}

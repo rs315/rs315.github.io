@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Judge Experiment | Roman Sokunov</title>
+<style>
+*{box-sizing:border-box}
+:root{
+ --bg:#080e1a;--panel:#111c2f;--line:#253650;
+ --text:#edf4ff;--muted:#9aafca;
+ --green:#41e4ac;--blue:#6eb6ff;--red:#ff917b
+}
+body{
+ margin:0;background:var(--bg);color:var(--text);
+ font:16px/1.6 system-ui,sans-serif
+}
+main{max-width:1280px;margin:auto;padding:32px}
+header{
+ padding:50px 0 42px;
+ border-bottom:1px solid var(--line)
+}
+.eyebrow{
+ font-size:12px;letter-spacing:3px;
+ color:var(--green);font-weight:700
+}
+h1{
+ font-size:clamp(34px,5vw,68px);
+ line-height:1.12;letter-spacing:-2px;margin:20px 0
+}
+h2{font-size:28px;margin:36px 0 16px}
+h3{margin:8px 0}
+p{color:var(--muted)}
+a{color:var(--blue)}
+.accent{color:var(--green)}
+.stats{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:14px;margin:26px 0
+}
+.stat,.panel{
+ background:var(--panel);border:1px solid var(--line);
+ border-radius:16px;padding:22px
+}
+.stat small{color:var(--muted)}
+.stat strong{
+ display:block;font-size:clamp(25px,3vw,42px);
+ letter-spacing:-1px;margin:5px 0
+}
+.green{color:var(--green)}
+.blue{color:var(--blue)}
+.red{color:var(--red)}
+.layout{
+ display:grid;grid-template-columns:1.2fr 1fr;
+ gap:22px;align-items:start
+}
+.viewer{
+ position:relative;overflow:hidden;
+ aspect-ratio:1;border-radius:12px;
+ background:#fff;user-select:none
+}
+.viewer img{
+ position:absolute;inset:0;width:100%;height:100%;
+ object-fit:contain;pointer-events:none
+}
+#before{clip-path:inset(0 50% 0 0)}
+.divider{
+ position:absolute;top:0;bottom:0;
+ left:50%;width:3px;background:white;
+ box-shadow:0 0 8px #0008;pointer-events:none
+}
+.divider:after{
+ content:"↔";position:absolute;top:50%;
+ left:50%;transform:translate(-50%,-50%);
+ background:#fff;color:#152238;
+ width:42px;height:42px;border-radius:50%;
+ text-align:center;line-height:42px;font-size:24px;
+ box-shadow:0 2px 12px #0005
+}
+.viewer input{
+ position:absolute;inset:0;width:100%;height:100%;
+ opacity:0;cursor:ew-resize;margin:0
+}
+.viewer:focus-within{outline:3px solid var(--blue)}
+.tag{
+ position:absolute;top:13px;
+ background:#061223dd;padding:5px 12px;
+ border-radius:7px;font-size:12px;
+ font-weight:700;pointer-events:none
+}
+.left{left:13px}
+.right{right:13px}
+button{
+ background:#182842;color:var(--text);
+ border:1px solid var(--line);border-radius:8px;
+ padding:10px 15px;cursor:pointer;font:inherit
+}
+button:hover,button.active{
+ background:var(--green);color:#08241b
+}
+.controls{
+ display:flex;gap:8px;flex-wrap:wrap;
+ margin:14px 0
+}
+#numbers button{flex:1;min-width:42px;padding:9px}
+.scoreline{
+ display:flex;align-items:center;
+ justify-content:space-between;gap:10px;
+ font-size:24px;font-weight:700;margin:15px 0
+}
+details{
+ margin:12px 0;border-top:1px solid var(--line);
+ padding:12px 0
+}
+summary{cursor:pointer;font-weight:600}
+li{margin:8px 0;color:#c1d0e4;font-size:14px}
+.prompt{
+ white-space:pre-wrap;overflow-wrap:anywhere;
+ background:#091324;padding:15px;border-radius:10px;
+ color:#bad5f7;font-size:14px
+}
+.chartrow{
+ display:grid;grid-template-columns:48px 1fr 70px;
+ align-items:center;gap:12px;margin:12px 0;
+ cursor:pointer
+}
+.bars{display:grid;gap:4px}
+.track{
+ background:#1b2c45;border-radius:5px;
+ overflow:hidden;height:14px
+}
+.bar{
+ height:100%;border-radius:5px;
+ font-size:10px;font-weight:800;
+ color:#071321;text-align:right;padding-right:5px;
+ line-height:14px
+}
+.old{background:var(--blue)}
+.new{background:var(--green)}
+.legend{display:flex;gap:25px;font-size:14px}
+.gallery{
+ display:grid;grid-template-columns:repeat(5,1fr);
+ gap:13px
+}
+.thumb{padding:8px;text-align:left;background:var(--panel)}
+.thumb img{
+ width:100%;aspect-ratio:1;object-fit:contain;
+ border-radius:6px;display:block;background:white
+}
+.thumb span{display:block;font-size:13px;margin:6px}
+.thumb:hover span,.thumb.active span{color:#08241b}
+footer{
+ border-top:1px solid var(--line);
+ margin-top:42px;padding:24px 0;color:var(--muted)
+}
+#status{padding:25px 0}
+.muted{color:var(--muted);font-size:14px}
+@media(max-width:850px){
+ main{padding:16px}
+ .layout{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .gallery{grid-template-columns:repeat(2,1fr)}
+ .panel,.stat{padding:15px}
+ header{padding:25px 0}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="eyebrow">DATATALKS.CLUB / MODULE 02 / MEDIA AGENT</div>
+<h1>Can an AI judge improve<br>
+<span class="accent">educational illustrations?</span></h1>
+<p>Ten illustrations of Python variables. One generation model.
+One AI reviewer. Two rounds of image generation.</p>
+<strong>Roman Sokunov</strong>
+<div class="muted">Production AI Agents for Generative Media · December 2026</div>
+</header>
+
+<div id="status">Loading experiment results…</div>
+
+<section id="content" hidden>
+<div class="stats">
+<div class="stat"><small>Original average</small>
+<strong class="blue" id="avgBefore"></strong>Out of 100</div>
+<div class="stat"><small>Improved average</small>
+<strong class="green" id="avgAfter"></strong>Out of 100</div>
+<div class="stat"><small>Average improvement</small>
+<strong class="green" id="gain"></strong>Score points</div>
+<div class="stat"><small>Final approval rate</small>
+<strong class="green" id="passRate"></strong>
+<span id="passCount"></span></div>
+</div>
+
+<h2>01 / Interactive comparison</h2>
+<p>Select an illustration and drag the divider to compare both versions.</p>
+<div class="controls" id="numbers"></div>
+
+<div class="layout">
+<div class="panel">
+<div class="viewer">
+<img id="after" alt="Improved illustration">
+<img id="before" alt="Original illustration">
+<div class="divider" id="divider"></div>
+<span class="tag left">BEFORE</span>
+<span class="tag right">AFTER</span>
+<input id="slider" type="range" min="0" max="100" value="50"
+aria-label="Compare original and improved illustration">
+</div>
+<div class="controls">
+<button onclick="slide(100)">Original</button>
+<button onclick="slide(50)">Compare</button>
+<button onclick="slide(0)">Improved</button>
+</div>
+<div class="controls">
+<button onclick="selectImage((current+9)%10)">← Previous</button>
+<button onclick="selectImage((current+1)%10)">Next →</button>
+</div>
+<div class="muted" id="seed"></div>
+</div>
+
+<div class="panel">
+<div class="eyebrow" id="imageTitle"></div>
+<div class="scoreline">
+<span class="blue" id="oldScore"></span>
+<span>→</span>
+<span class="green" id="newScore"></span>
+</div>
+<div id="verdict"></div>
+
+<details open>
+<summary>Original image — issues detected</summary>
+<ul id="oldProblems"></ul>
+</details>
+
+<details>
+<summary>Improved image — remaining issues</summary>
+<ul id="newProblems"></ul>
+</details>
+
+<details>
+<summary>Improved image — strengths</summary>
+<ul id="strengths"></ul>
+</details>
+
+<details>
+<summary>Original generation prompt</summary>
+<div class="prompt" id="originalPrompt"></div>
+</details>
+
+<details>
+<summary>Judge-rewritten prompt</summary>
+<div class="prompt" id="improvedPrompt"></div>
+</details>
+
+<details>
+<summary>Suggested next iteration</summary>
+<div class="prompt" id="nextPrompt"></div>
+</details>
+</div>
+</div>
+
+<h2>02 / Score improvement</h2>
+<div class="panel">
+<div class="legend">
+<span class="blue">● Original</span>
+<span class="green">● Improved</span>
+</div>
+<div id="chart"></div>
+</div>
+
+<h2>03 / Generated illustrations</h2>
+<p>Click any image to inspect its original version and the judge's feedback.</p>
+<div class="gallery" id="gallery"></div>
+
+<h2>04 / Experiment design</h2>
+<div class="panel">
+<h3>Research question</h3>
+<p>Can structured feedback from a multimodal AI judge improve the
+educational usefulness of generated illustrations?</p>
+
+<h3>Generation</h3>
+<p>Z-Image-Turbo on Nebius Serverless AI, NVIDIA B300.
+Ten 1024 × 1024 images per round.
+Seeds 42–51, nine inference steps, guidance scale 0.</p>
+
+<h3>Evaluation</h3>
+<p id="judgeInfo"></p>
+
+<h3>Feedback loop</h3>
+<p>The judge reviewed each original illustration, identified problems
+and proposed a revised prompt. The generator then produced a new image
+using the corresponding original seed. The same judge evaluated the
+second round using the same assessment criteria.</p>
+
+<h3>Key finding</h3>
+<p id="finding"></p>
+
+<h3>What the judge caught</h3>
+<p>The original images frequently lacked a clear relationship between
+a variable name and its value. Some contained misspelled words such as
+“Pythor” and “Varitable”. In the second round, the judge also flagged
+an assignment using Alice without quotation marks, which would refer
+to an identifier instead of a string literal.</p>
+
+<h3>Limitations</h3>
+<p>The experiment contains ten paired examples. The same model
+suggested prompt improvements and evaluated the resulting images.
+The scores represent automated assessment. Independent human review
+and testing with learners would be needed to establish actual
+educational effectiveness.</p>
+</div>
+
+<h2>05 / Reproducibility</h2>
+<div class="panel">
+<p><a href="python_agent/comparison/comparison.csv">Download comparison CSV</a></p>
+<p><a href="python_agent/comparison/comparison.json">Download comparison JSON</a></p>
+<p><a href="python_agent/results/summary.json">Original judge results</a></p>
+<p><a href="python_agent/after/reviews/summary.json">Improved judge results</a></p>
+<p><a href="python_agent/generation_queue.json">Generation prompts and seeds</a></p>
+<p><a href="https://github.com/rs315/rs315.github.io/tree/main/genmediagents-course/week2">Source code on GitHub</a></p>
+</div>
+</section>
+
+<footer>
+Roman Sokunov · DataTalks.Club · Production AI Agents for Generative Media
+<br>Module 2 — Multi-Agent Media Workflows
+</footer>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+let beforeData,afterData,queue,current=0;
+
+function slide(n){
+ $('slider').value=n;
+ $('before').style.clipPath=`inset(0 ${100-n}% 0 0)`;
+ $('divider').style.left=n+'%';
+}
+
+$('slider').addEventListener('input',e=>slide(+e.target.value));
+
+function list(id,items){
+ const el=$(id);
+ el.replaceChildren();
+ for(const text of items){
+  const li=document.createElement('li');
+  li.textContent=text;
+  el.append(li);
+ }
+}
+
+function selectImage(i){
+ current=i;
+ const b=beforeData.reviews[i];
+ const a=afterData.reviews.find(x=>x.image===b.image);
+ const q=queue.find(x=>x.image===b.image);
+
+ $('before').src='../week1/'+b.image;
+ $('after').src='python_agent/after/images/'+a.image;
+ $('imageTitle').textContent='ILLUSTRATION '+String(i+1).padStart(2,'0');
+ $('oldScore').textContent=b.score+'/100';
+ $('newScore').textContent=a.score+'/100';
+ $('verdict').textContent=
+  b.verdict+' → '+a.verdict+'  |  +'+(a.score-b.score)+' points';
+ $('verdict').className=a.verdict==='PASS'?'green':'red';
+ $('seed').textContent=`Seed ${q.seed} · ${q.size} · ${q.num_inference_steps} steps`;
+
+ list('oldProblems',b.problems);
+ list('newProblems',a.problems);
+ list('strengths',a.strengths);
+
+ $('originalPrompt').textContent=
+ 'A creative visual representation of a variable in Python, educational technical illustration, futuristic style';
+
+ $('improvedPrompt').textContent=q.prompt;
+ $('nextPrompt').textContent=a.improved_prompt;
+
+ document.querySelectorAll('#numbers button,.thumb').forEach(
+ el=>el.classList.toggle('active',Number(el.dataset.index)===i)
+ );
+
+ slide(50);
+}
+
+async function loadJSON(path){
+ const r=await fetch(path);
+ if(!r.ok)throw Error(path+' — HTTP '+r.status);
+ return r.json();
+}
+
+async function init(){
+ [beforeData,afterData,queue]=await Promise.all([
+ loadJSON('python_agent/results/summary.json'),
+ loadJSON('python_agent/after/reviews/summary.json'),
+ loadJSON('python_agent/generation_queue.json')
+ ]);
+
+ $('avgBefore').textContent=beforeData.average_score.toFixed(1);
+ $('avgAfter').textContent=afterData.average_score.toFixed(1);
+ $('gain').textContent='+'+
+ (afterData.average_score-beforeData.average_score).toFixed(1);
+
+ $('passRate').textContent=
+ Math.round(100*afterData.passed/afterData.total)+'%';
+
+ $('passCount').textContent=
+ `${afterData.passed} of ${afterData.total} images approved`;
+
+ $('judgeInfo').textContent=
+ `${afterData.judge_model} assessed conceptual correctness, readability, visual coherence, educational usefulness and misleading details. Each image received a score from 0 to 100 and a PASS or RETRY verdict.`;
+
+ $('finding').textContent=
+ `The average score increased from ${beforeData.average_score} to ${afterData.average_score}. The number of approved illustrations increased from ${beforeData.passed} to ${afterData.passed} out of ${afterData.total}.`;
+
+ beforeData.reviews.forEach((b,i)=>{
+  const a=afterData.reviews.find(x=>x.image===b.image);
+  const number=String(i+1).padStart(2,'0');
+
+  const button=document.createElement('button');
+  button.textContent=number;
+  button.dataset.index=i;
+  button.onclick=()=>selectImage(i);
+  $('numbers').append(button);
+
+  const row=document.createElement('div');
+  row.className='chartrow';
+  row.innerHTML=`
+   <span>${number}</span>
+   <div class="bars">
+    <div class="track"><div class="bar old" style="width:${b.score}%">${b.score}</div></div>
+    <div class="track"><div class="bar new" style="width:${a.score}%">${a.score}</div></div>
+   </div>
+   <strong class="green">+${a.score-b.score}</strong>`;
+  row.onclick=()=>{
+   selectImage(i);
+   $('numbers').scrollIntoView({behavior:'smooth'});
+  };
+  $('chart').append(row);
+
+  const thumb=document.createElement('button');
+  thumb.className='thumb';
+  thumb.dataset.index=i;
+
+  const img=document.createElement('img');
+  img.src='python_agent/after/images/'+a.image;
+  img.loading='lazy';
+  img.alt='Illustration '+number;
+
+  const label=document.createElement('span');
+  label.textContent=`${number} · ${a.score}/100 · ${a.verdict}`;
+  label.className=a.verdict==='PASS'?'green':'red';
+
+  thumb.append(img,label);
+  thumb.onclick=()=>{
+   selectImage(i);
+   $('numbers').scrollIntoView({behavior:'smooth'});
+  };
+
+  $('gallery').append(thumb);
+ });
+
+ $('status').hidden=true;
+ $('content').hidden=false;
+ selectImage(3);
+}
+
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input,button,summary'))return;
+ if(e.key==='ArrowRight')selectImage((current+1)%10);
+ if(e.key==='ArrowLeft')selectImage((current+9)%10);
+});
+
+init().catch(e=>{
+ $('status').textContent='Could not load experiment data: '+e.message;
+});
+</script>
+</body>
+</html>

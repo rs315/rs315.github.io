@@ -1,0 +1,20 @@
+{
+  "verdict": "RETRY",
+  "score": 68,
+  "description": "The illustration shows a two-part layout on a white background. On the right is a large dark-navy rounded rectangle containing a single line of code, \"age = 25\", with syntax-highlighting colors (orange variable name, white equals sign, green number). On the left is an open blue storage box with a white card sticking out showing the number \"25\", and a white name tag on the front reading \"age\". Two small rounded label bubbles are present: \"variable\" sits on/above the box lid, and \"value\" floats in the space between the box and the code card, not clearly attached to anything. A black curved arrow starts near the code card and points toward the box. A bold caption at the bottom reads: \"A variable is a name that points to a value.\"",
+  "strengths": [
+    "Correct, valid Python syntax: 'age = 25' with proper syntax-highlighting colors (orange name, white '=', green value).",
+    "Classic, beginner-friendly box-with-name-tag metaphor; the box's name tag 'age' matches the variable name in the code, and the card inside shows '25', reinforcing the name→value mapping.",
+    "The number 25 appears consistently in both the code and the card, helping beginners connect code to the visual model.",
+    "All text is legible and the bottom caption states the core concept in one sentence.",
+    "Clean, friendly flat-vector style with high contrast, appropriate for absolute beginners."
+  ],
+  "problems": [
+    "The dark code card is massively oversized: more than half of it is empty navy space below the single code line, which looks like a layout error and is a distracting visual defect.",
+    "The 'value' label bubble floats in empty space between the box and the code card; it does not clearly point at the card showing '25', so the viewer cannot tell what it labels (logical relationship ambiguity).",
+    "The arrowhead lands on the box lid rather than on the '25' card, leaving unclear what exactly is being pointed at.",
+    "Minor metaphor inconsistency: the caption says a variable 'points to' a value, while the visual uses the containment metaphor (a box holding a card). Either metaphor is fine alone, but mixing them slightly weakens clarity.",
+    "The 'variable' label sits ambiguously on the lid/edge rather than clearly identifying the whole box."
+  ],
+  "improved_prompt": "Educational illustration for absolute beginners explaining a Python variable, flat vector style, clean white background, square format. LEFT: a friendly open blue storage box seen in slight three-quarter view; a white name tag on the front of the box reads \"age\"; inside the box stands a white card showing the bold number \"25\". Two small rounded label bubbles with thin clear pointer lines: one labeled \"variable\" attached to the box itself, one labeled \"value\" attached directly to the card \"25\". RIGHT: a compact dark navy rounded code card just large enough for one line of code — \"age = 25\" — rendered in monospaced font with \"age\" in orange, \"=\" in white, and \"25\" in green, matching the style of the number on the card; no oversized empty space around the code. One smooth dark curved arrow leads from the code card to the card \"25\" inside the box, showing that the code stores the value 25 in the box named age. Bottom caption in bold dark blue sans-serif: \"A variable is a labeled box that stores a value.\" Balanced composition, generous margins, consistent colors, readable text only as specified, no extra text, no watermarks, no visual clutter."
+}

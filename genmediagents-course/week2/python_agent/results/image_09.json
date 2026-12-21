@@ -1,0 +1,19 @@
+{
+  "verdict": "RETRY",
+  "score": 15,
+  "description": "The image is a decorative, logo-style graphic rather than an educational diagram. On a dark navy background with faint keyboard-grid patterns and glossy spheres, a large glowing cyan blob/badge dominates the center. Inside it is a wordmark that reads \"ython\" in dark rounded letters — the first glyph is a malformed squiggle (a distorted 'g'-like shape with a white stroke), so the word \"Python\" is garbled. Below the text sit abstract orange and yellow comma-like shapes (loose fragments resembling the Python logo). Scattered around are white mouse-cursor arrows, small triangles, dots, and circles. There is no variable name, no value, no box/label metaphor, no arrow connecting a name to data, no code, and no explanatory text. Nothing in the image teaches what a Python variable is.",
+  "strengths": [
+    "Polished, modern dark-UI aesthetic with a clear glowing focal point",
+    "Color palette is visually pleasant and would feel on-brand for a Python course",
+    "Composition is balanced and free of severe rendering artifacts outside the garbled wordmark"
+  ],
+  "problems": [
+    "Conceptual failure: the image contains no representation of a variable at all — no name, no value, and no name-to-value relationship, so it cannot teach the target concept.",
+    "The text is garbled: it reads 'ython' with a malformed first glyph instead of the word 'Python', violating the requirement for readable, meaningful text.",
+    "The visual style is a branded logo/banner, not a diagram; a beautiful badge alone is insufficient for education.",
+    "Abstract orange and yellow shapes have no mapping to any programming concept and appear as random fragments.",
+    "Distracting decorative elements (mouse cursors, triangles, dots, keyboard grids, spheres) add noise without meaning.",
+    "No code, labels, or captions are present, leaving a beginner with nothing to learn from."
+  ],
+  "improved_prompt": "Flat vector educational illustration for absolute Python beginners, clean white background, minimal modern style, NO logos, no cursors, no decorative clutter. Center: one simple rectangular storage box drawn with a soft blue outline, containing the large clearly readable number 12. A small rounded name tag is attached to the top-left of the box with the label \"age\" in dark text. Above the box, one line of monospaced code text: age = 12. A thin arrow points from the word \"age\" to the box. Below the box, one short caption in plain sans-serif text: \"A variable is a name that points to a stored value.\" High contrast, large legible fonts, perfect spelling, simple two-color palette (blue and orange), everything cleanly labeled and pedagogically clear."
+}

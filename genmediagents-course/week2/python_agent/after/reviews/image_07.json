@@ -1,0 +1,17 @@
+{
+  "verdict": "PASS",
+  "score": 90,
+  "description": "The illustration contains three stacked elements on a white background. (1) Top: the valid Python statement \"age = 25\" rendered in large friendly type, with \"age\" in blue, \"=\" in gray, and \"25\" in orange. (2) Middle: a diagram consisting of a white rounded card containing the word \"age\" in dark navy, a bold dark arrow pointing rightward, and an orange rounded card containing the number \"25\" in white. (3) Bottom: the caption \"A variable is a label that points to a value.\" The color coding (blue for the name, orange for the value) visually links the code line to the diagram cards, and the arrow direction (name → value) correctly reflects Python's name-binding/reference semantics. There is no misleading syntax, no box-container metaphor (which would be less accurate for Python), and no invented or confusing elements. Only minor issue: the rendering is slightly soft/blurry and the caption's line break is a bit awkward, but all text remains fully legible and nothing misleads.",
+  "strengths": [
+    "Conceptually correct: the arrow runs from the variable name 'age' to the value '25', accurately modeling Python's name-binds-to-value semantics, and the caption states this explicitly",
+    "Excellent visual metaphor: 'label pointing to value' is beginner-friendly and more accurate for Python than a 'box containing a value' metaphor",
+    "Smart color coding (blue 'age' and orange '25' in the code line matching the card colors below) helps beginners connect the syntax to the diagram",
+    "Valid, realistic Python syntax ('age = 25') with no misleading constructs; no quotes around the integer, no invented keywords",
+    "Clean, uncluttered layout with a plain-language caption that reinforces the visual message; minimal risk of distraction"
+  ],
+  "problems": [
+    "Slight blurriness / low resolution in the rendering, though all text remains readable",
+    "The caption line break ('that points / to a value.') is slightly awkward, a purely cosmetic issue"
+  ],
+  "improved_prompt": "A clean, flat-design educational diagram on a plain white background teaching Python variables to absolute beginners, crisp high-resolution vector style. At the top, the valid Python code line \"age = 25\": the word \"age\" in bold rounded bright blue, the \"=\" in neutral gray, the number \"25\" in bold vivid orange. Below, a diagram: on the left, a white rounded-corner card with a soft drop shadow containing the word \"age\" in dark navy; a thick dark navy arrow points horizontally right from this card toward an orange rounded-corner card containing the number \"25\" in large bold white text. Color-code consistently: blue always marks the variable name \"age\", orange always marks the value 25, matching the colors in the code line above. At the bottom, one line of gray caption text: \"A variable is a label that points to a value.\" Generous white space, minimal decoration, sharp legible typography, no watermark, no extra objects."
+}

@@ -1,0 +1,67 @@
+{
+  "model": "Z-Image-Turbo",
+  "gpu": "NVIDIA B300 Spot",
+  "startup_seconds": 475.2571097959999,
+  "images": [
+    {
+      "image": "image_01.png",
+      "seed": 42,
+      "original_score": 20,
+      "request_seconds": 2.361
+    },
+    {
+      "image": "image_02.png",
+      "seed": 43,
+      "original_score": 15,
+      "request_seconds": 2.394
+    },
+    {
+      "image": "image_03.png",
+      "seed": 44,
+      "original_score": 20,
+      "request_seconds": 1.51
+    },
+    {
+      "image": "image_04.png",
+      "seed": 45,
+      "original_score": 15,
+      "request_seconds": 1.512
+    },
+    {
+      "image": "image_05.png",
+      "seed": 46,
+      "original_score": 20,
+      "request_seconds": 1.517
+    },
+    {
+      "image": "image_06.png",
+      "seed": 47,
+      "original_score": 15,
+      "request_seconds": 1.464
+    },
+    {
+      "image": "image_07.png",
+      "seed": 48,
+      "original_score": 12,
+      "request_seconds": 1.598
+    },
+    {
+      "image": "image_08.png",
+      "seed": 49,
+      "original_score": 12,
+      "request_seconds": 1.542
+    },
+    {
+      "image": "image_09.png",
+      "seed": 50,
+      "original_score": 15,
+      "request_seconds": 1.571
+    },
+    {
+      "image": "image_10.png",
+      "seed": 51,
+      "original_score": 17,
+      "request_seconds": 1.514
+    }
+  ]
+}

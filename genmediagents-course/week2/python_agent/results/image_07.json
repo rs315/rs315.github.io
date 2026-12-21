@@ -1,0 +1,19 @@
+{
+  "verdict": "RETRY",
+  "score": 12,
+  "description": "The image is a decorative, tech-styled graphic on a dark navy background with a glowing circuit-like border. In the center is a glowing blue sphere containing a large yellow-to-green rounded blob with a blue swoosh — a distorted, inaccurate rendering resembling the Python logo. Overlaid across it is large dark navy text reading \"Pythor\" — a misspelling of \"Python\". Four white speech bubbles sit in the corners, each pointing toward the central sphere, but every bubble contains only blank placeholder bars instead of real text. Small decorative dots and sparkles fill the background. Critically, the image contains no variable, no name, no value, no assignment, and no code of any kind — it is generic Python branding, not an explanation of what a variable is.",
+  "strengths": [
+    "Clean, modern flat design with a pleasant, consistent blue color palette",
+    "Good visual contrast and high legibility of the large central word",
+    "Soft, appealing rendering without major artifacting in shapes or lighting"
+  ],
+  "problems": [
+    "The word 'Python' is misspelled as 'Pythor' — misleading text for beginners",
+    "Speech bubbles contain only empty placeholder bars instead of readable, meaningful text",
+    "The central logo is a garbled, inaccurate version of the Python logo",
+    "No depiction of a variable, a name, a value, or any name-to-value relationship — the core concept is entirely absent",
+    "Visual elements (bubbles pointing at the logo) have no logical educational relationship or narrative",
+    "The image teaches nothing about Python variables; it is decorative branding rather than instruction"
+  ],
+  "improved_prompt": "Educational flat vector illustration for absolute Python beginners, clean light background, landscape 16:9. Topic: \"a Python variable is a name that refers to a value\". Layout: on the left, a rounded rectangle card with the label \"age\" written in a monospace code font, dark navy text, styled like a variable name; a bold curved arrow points from this card to the right, ending at a bright orange rounded box clearly labeled with the number 25, representing the stored value. Above the diagram, display the exact code line \"age = 25\" in a monospace font: \"age\" in blue, \"=\" in gray, \"25\" in orange — spell every word exactly as specified, no invented characters. Below the diagram, one short caption in clean sans-serif: \"A variable is a label that points to a value.\" Style: friendly textbook infographic, soft shadows, rounded corners, consistent palette of navy, blue, orange and white, generous white space, high-contrast legible typography. Strictly forbid gibberish letters, misspellings, placeholder bars, and decorative filler text; every text element must be real, correctly spelled English. Do not include the Python logo or any extra decorative tech elements."
+}

@@ -1,0 +1,19 @@
+{
+  "verdict": "PASS",
+  "score": 92,
+  "description": "The illustration shows a friendly, minimal diagram titled \"What is a variable?\" Two rounded white boxes with teal borders are connected by a large \"=\" sign. The left box contains the word \"age\" in teal and is labeled underneath as \"variable name\"; the right box contains \"25\" in orange and is labeled \"the value\". A hand-drawn curved arrow arcs from the left box to the right box, annotated with the phrase \"the name refers to the value\". At the bottom, the actual Python statement \"age = 25\" is shown in code-style text. This is conceptually correct for Python: the variable name refers to (is bound to) a value, the arrow direction matches that mental model, and the code line is valid Python syntax. The visual metaphor (name box → value box) is clear, well-labeled, uncluttered, and appropriate for absolute beginners. All text is legible with no garbled words or distracting artifacts.",
+  "strengths": [
+    "Conceptually correct model: a variable name refers to a value, and the arrow direction (name → value) matches the annotation 'the name refers to the value'",
+    "Both components are explicitly labeled ('variable name' and 'the value'), reinforcing the mapping for beginners",
+    "Includes real, valid Python syntax ('age = 25') so learners connect the diagram to actual code",
+    "Clean, uncluttered layout with strong color contrast (teal for the name, orange for the value) that aids visual separation",
+    "Friendly rounded typography and simple two-box metaphor are appropriate for absolute beginners",
+    "No misleading syntax, no garbled or unreadable text, no distracting visual defects"
+  ],
+  "problems": [
+    "The standalone '=' sign between the two boxes could be misread by novices as mathematical equality rather than assignment, though the code line 'age = 25' below largely mitigates this.",
+    "The arrow's tail starts slightly above the 'age' box rather than visually touching it, making the start point marginally ambiguous.",
+    "The diagram shows the '=' as a connector between concepts but does not explicitly mention that '=' in Python is an assignment operator (a minor missed teaching opportunity, not an error)."
+  ],
+  "improved_prompt": "N/A — image passes; no revision needed."
+}
