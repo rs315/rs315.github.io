@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factory Scale Challenge | Roman Sokunov</title>
+<style>
+*{box-sizing:border-box}
+:root{
+--bg:#080e1a;--panel:#111c2f;--line:#253650;
+--text:#edf4ff;--muted:#a5b8d2;--green:#41e4ac;
+--blue:#6eb6ff;--red:#ff917b;--gold:#ffcc76
+}
+body{
+margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,sans-serif
+}
+main{max-width:1260px;margin:auto;padding:32px}
+header{padding:42px 0;border-bottom:1px solid var(--line)}
+h1{
+font-size:clamp(36px,5vw,68px);
+line-height:1.1;letter-spacing:-2px;margin:22px 0
+}
+h2{font-size:29px;margin:42px 0 18px}
+h3{margin:12px 0}
+p,li{color:var(--muted)}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.label{
+font-size:12px;font-weight:700;
+letter-spacing:3px;color:var(--green)
+}
+.green{color:var(--green)}
+.red{color:var(--red)}
+.blue{color:var(--blue)}
+.gold{color:var(--gold)}
+.stats{
+display:grid;grid-template-columns:repeat(4,1fr);
+gap:15px;margin-top:28px
+}
+.panel,.stat{
+background:var(--panel);border:1px solid var(--line);
+border-radius:16px;padding:24px
+}
+.stat strong{display:block;font-size:36px;margin:5px 0}
+small{color:var(--muted)}
+.flow{
+display:grid;grid-template-columns:repeat(4,1fr);
+gap:14px
+}
+.flow div{
+background:#0b1526;border-radius:12px;
+padding:20px;border-top:3px solid var(--blue)
+}
+.flow strong{display:block;font-size:27px}
+.flow div:nth-child(2){border-color:var(--red)}
+.flow div:nth-child(3){border-color:var(--gold)}
+.flow div:nth-child(4){border-color:var(--green)}
+.bar{
+display:flex;height:25px;border-radius:8px;
+overflow:hidden;background:#253650;margin:15px 0
+}
+.bar div{height:100%}
+.legend{
+display:flex;flex-wrap:wrap;gap:22px;
+font-size:14px;margin:12px 0
+}
+.layout{
+display:grid;grid-template-columns:1.05fr 1fr;
+gap:22px;align-items:start
+}
+#picture{
+display:block;width:100%;border-radius:12px;
+cursor:zoom-in;aspect-ratio:1;object-fit:contain
+}
+button{
+background:#182842;border:1px solid #304463;
+color:var(--text);padding:11px 16px;
+font:inherit;border-radius:9px;cursor:pointer
+}
+button:hover,button.active{
+background:var(--green);color:#061b14
+}
+.controls{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}
+#numbers button{flex:1;min-width:45px;padding:10px}
+.badge{
+font-weight:700;font-size:14px;
+border-radius:7px;padding:7px 13px;
+display:inline-block;background:#0a1424
+}
+.gallery{
+display:grid;grid-template-columns:repeat(5,1fr);
+gap:14px
+}
+.thumb{padding:9px;text-align:left;background:var(--panel)}
+.thumb img{width:100%;display:block;border-radius:7px}
+.thumb span{display:block;margin:7px 4px;font-size:13px}
+.thumb:hover span,.thumb.active span{color:#061b14}
+details{border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+summary{cursor:pointer;font-weight:600}
+li{margin:10px 0;font-size:14px}
+#fix{overflow-wrap:anywhere;font-size:14px}
+table{width:100%;border-collapse:collapse}
+td,th{
+text-align:left;padding:13px;
+border-bottom:1px solid var(--line)
+}
+td:last-child{color:var(--green);text-align:right}
+.callout{
+border-left:4px solid var(--gold);padding:16px 22px;
+background:#211e20;border-radius:8px;margin:20px 0
+}
+.crops{
+display:grid;grid-template-columns:repeat(5,1fr);
+gap:12px
+}
+.crop{
+height:100px;border-radius:8px;
+background-repeat:no-repeat;background-size:400% auto;
+background-position:right bottom
+}
+dialog{
+padding:10px;background:#111c2f;
+border:1px solid var(--line);border-radius:16px;
+max-width:95vw;max-height:95vh;color:white
+}
+dialog::backdrop{background:#000d}
+dialog img{max-width:88vw;max-height:78vh;display:block}
+footer{
+margin-top:42px;padding:28px 0;
+border-top:1px solid var(--line);
+color:var(--muted);font-size:14px
+}
+@media(max-width:800px){
+main{padding:16px}
+.stats,.flow,.gallery,.crops{grid-template-columns:repeat(2,1fr)}
+.layout{grid-template-columns:1fr}
+.stat,.panel{padding:16px}
+.stat strong{font-size:28px}
+td{font-size:14px;padding:9px}
+}
+</style>
+</head>
+<body>
+<main>
+<a href="../">← Course homepage</a>
+
+<header>
+<div class="label">DATATALKS.CLUB · MODULE 03 · NEBIUS</div>
+<h1>Factory Scale<br><span class="green">Challenge</span></h1>
+<p>Batch image generation, Spot GPU interruption,
+checkpoint recovery and automated quality control.</p>
+<strong>Roman Sokunov</strong>
+<p>Production AI Agents for Generative Media · December 2026</p>
+</header>
+
+<div id="status">Loading experiment data…</div>
+
+<section id="content" hidden>
+
+<div class="stats">
+<div class="stat"><small>Completed orders</small>
+<strong class="blue" id="completed"></strong>
+<small>200 planned</small></div>
+<div class="stat"><small>Previously saved images redrawn</small>
+<strong class="green" id="redrawn"></strong>
+<small>Recovery verified</small></div>
+<div class="stat"><small>Estimated total cost</small>
+<strong class="green" id="cost"></strong>
+<small>GPU and AI reviews</small></div>
+<div class="stat"><small>Judge approval rate</small>
+<strong class="gold" id="rate"></strong>
+<small>40% minimum required</small></div>
+</div>
+
+<h2>01 / Interruption and recovery</h2>
+
+<div class="panel">
+<div class="flow">
+<div><small>01 · First Job</small>
+<strong>5 images</strong>Saved to Object Storage</div>
+<div><small>02 · Interruption</small>
+<strong class="red">Cancelled</strong>Controlled interruption</div>
+<div><small>03 · Replacement</small>
+<strong class="gold">20 images</strong>Remaining orders only</div>
+<div><small>04 · Verification</small>
+<strong class="green">25 / 25</strong>Original files unchanged</div>
+</div>
+
+<h3>First batch completion</h3>
+
+<div class="bar">
+<div style="width:20%;background:#6eb6ff"></div>
+<div style="width:80%;background:#41e4ac"></div>
+</div>
+
+<div class="legend">
+<span class="blue">● 5 original images</span>
+<span class="green">● 20 recovered images</span>
+</div>
+
+<p>The first Spot Job was deliberately cancelled after five
+illustrations had reached Object Storage. A replacement Job
+processed the remaining twenty orders. SHA-256 fingerprints
+confirmed that the original images remained unchanged.</p>
+
+<a href="recovery-evidence.json">View recovery evidence ↗</a>
+</div>
+
+<h2>02 / Automated quality control</h2>
+<div class="panel">
+<h3>Google Gemma 3 27B</h3>
+<p>Ten illustrations from the completed batch were evaluated
+against individual gift descriptions and visual restrictions.</p>
+
+<div class="bar">
+<div id="passBar" style="background:#41e4ac"></div>
+<div id="retryBar" style="background:#ff917b"></div>
+</div>
+
+<div class="legend">
+<span class="green" id="passLabel"></span>
+<span class="red" id="retryLabel"></span>
+</div>
+
+<div class="callout">
+<strong class="gold">QUALITY LIMIT REACHED</strong>
+<p>The measured approval rate was 10%, below the predefined
+40% minimum. The experiment stopped after the first batch.
+The remaining 175 orders were not submitted.</p>
+</div>
+
+<p>The 40% threshold was selected as an exploratory minimum
+for this pilot. Continuing a large batch with a substantially
+lower approval rate would produce too many unusable assets.</p>
+</div>
+
+<h2>03 / Interactive illustration review</h2>
+<p>Select an illustration to inspect the AI judge's verdict.
+Click the image to enlarge it.</p>
+
+<div class="controls" id="numbers"></div>
+
+<div class="layout">
+<div class="panel">
+<img id="picture" alt="Generated Christmas illustration">
+<div class="controls">
+<button onclick="selectImage((current+9)%10)">← Previous</button>
+<button onclick="zoom()">Enlarge</button>
+<button onclick="selectImage((current+1)%10)">Next →</button>
+</div>
+</div>
+
+<div class="panel">
+<div class="label" id="order"></div>
+<h2 id="name" style="margin-top:12px"></h2>
+<span class="badge" id="verdict"></span>
+
+<h3>Judge's reasoning</h3>
+<ul id="reasons"></ul>
+
+<details open>
+<summary>Suggested correction</summary>
+<p id="fix"></p>
+</details>
+
+<details>
+<summary>Evaluation metadata</summary>
+<p id="tokens"></p>
+</details>
+</div>
+</div>
+
+<h2>04 / Reviewed illustrations</h2>
+<div class="controls">
+<button onclick="filterGallery('ALL')">All 10</button>
+<button onclick="filterGallery('PASS')">PASS</button>
+<button onclick="filterGallery('RETRY')">RETRY</button>
+</div>
+<div class="gallery" id="gallery"></div>
+
+<h2>05 / What did the judge miss?</h2>
+
+<div class="panel">
+<h3>Recurring signature-like artifacts</h3>
+
+<p>The judge mentioned signature-like marks in eight of the ten
+reviewed illustrations. A separate visual inspection suggested
+similar marks may also be present in the other two images,
+including the approved illustration.</p>
+
+<p>Inspect the enlarged bottom-right corners below.</p>
+
+<div class="crops" id="crops"></div>
+
+<div class="callout">
+<strong class="gold">An important limitation</strong>
+<p>These observations suggest that automated review can miss
+recurring visual artifacts. The marks may be synthetic
+pseudo-signatures. Their origin has not been independently
+established.</p>
+</div>
+
+<p>Another recurring issue was the difference between receiving
+a gift and already using it. Several illustrations showed
+children playing with their gifts instead of the requested
+moment of receiving them.</p>
+
+<p>Future experiments should separate gift recognition,
+scene interpretation and artifact detection into distinct
+evaluation criteria.</p>
+</div>
+
+<h2>06 / Cost and performance</h2>
+
+<div class="panel">
+<table>
+<tr><td>Generation model</td><td>Sana</td></tr>
+<tr><td>Infrastructure</td><td>Nebius Serverless AI</td></tr>
+<tr><td>GPU</td><td>NVIDIA H100 Spot</td></tr>
+<tr><td>Review model</td><td>Gemma 3 27B</td></tr>
+<tr><td>Planned orders</td><td>200</td></tr>
+<tr><td>Completed orders</td><td>25</td></tr>
+<tr><td>Reviewed illustrations</td><td>10</td></tr>
+<tr><td>Accepted illustrations</td><td>1</td></tr>
+<tr><td>Peak parallel Jobs</td><td>1</td></tr>
+<tr><td>Wall-clock time</td><td id="wall"></td></tr>
+<tr><td>Estimated GPU time</td><td>894.27 seconds</td></tr>
+<tr><td>Assumed H100 hourly rate</td><td>$0.85</td></tr>
+<tr><td>Estimated GPU cost</td><td>$0.211146</td></tr>
+<tr><td>Estimated review cost</td><td>$0.000884</td></tr>
+<tr><td>Total estimated cost</td><td id="total"></td></tr>
+<tr><td>Estimated cost per generated image</td><td id="unit"></td></tr>
+<tr><td>Redrawn images</td><td>0</td></tr>
+</table>
+<p><small>Estimates use the course pricing assumptions and
+client-side timing records. Actual cloud billing may differ.</small></p>
+</div>
+
+<h2>07 / Reproducibility</h2>
+
+<div class="panel">
+<p><a href="summary.json">Homework summary JSON ↗</a></p>
+<p><a href="initial_reviews.json">All ten AI reviews ↗</a></p>
+<p><a href="recovery-evidence.json">Recovery evidence ↗</a></p>
+<p><a href="orders.csv">Prepared 200-order dataset ↗</a></p>
+<p><a href="config.json">Experiment configuration ↗</a></p>
+<p><a href="https://github.com/rs315/rs315.github.io/tree/main/genmediagents-course/week3">Source code on GitHub ↗</a></p>
+</div>
+
+</section>
+
+<footer>
+Roman Sokunov · 2026 · Production AI Agents for Generative Media
+<br>DataTalks.Club · Nebius
+<br><br>
+<a href="../">Course homepage</a> ·
+<a href="../week2/">Previous experiment</a>
+</footer>
+
+<dialog id="modal">
+<img id="large" alt="Enlarged illustration">
+<button onclick="document.getElementById('modal').close()">Close ×</button>
+</dialog>
+
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+let reviews=[],current=0;
+
+const gifts=[
+"Telescope","Wooden train set","Robot kit","Paint set",
+"Microscope","Plush reindeer","Soccer ball","Ice skates",
+"Building blocks","Storybook"
+];
+
+function zoom(){
+ $('large').src=$('picture').src;
+ $('modal').showModal();
+}
+
+$('picture').onclick=zoom;
+
+function selectImage(i){
+ current=i;
+ const r=reviews[i];
+
+ $('picture').src='images/'+r.id+'.png';
+ $('picture').alt=gifts[i];
+ $('order').textContent='ORDER '+r.id.toUpperCase();
+ $('name').textContent=r.name+' · '+gifts[i];
+
+ $('verdict').textContent=r.verdict;
+ $('verdict').className='badge '+(
+ r.verdict==='PASS'?'green':'red');
+
+ $('reasons').replaceChildren();
+
+ const issues=r.reasons.length?r.reasons:
+ ['The judge reported no violations of the supplied brief.'];
+
+ for(const text of issues){
+    const li=document.createElement('li');
+    li.textContent=text;
+    $('reasons').append(li);
+ }
+
+ $('fix').textContent=r.fix||'No correction requested.';
+ $('tokens').textContent=
+ `Input tokens: ${r.tokens_in} · Output tokens: ${r.tokens_out}`;
+
+ document.querySelectorAll('#numbers button,.thumb').forEach(
+ el=>el.classList.toggle('active',Number(el.dataset.index)===i)
+ );
+}
+
+function filterGallery(mode){
+ document.querySelectorAll('.thumb').forEach(el=>{
+ el.hidden=mode!=='ALL' && el.dataset.verdict!==mode;
+ });
+}
+
+async function load(path){
+ const r=await fetch(path);
+ if(!r.ok)throw Error(path+' HTTP '+r.status);
+ return r.json();
+}
+
+async function init(){
+ const summary=await load('summary.json');
+ reviews=await load('initial_reviews.json');
+
+ const passed=summary.accepted_illustrations;
+ const count=summary.reviewed_illustrations;
+ const percentage=100*passed/count;
+
+ $('completed').textContent=
+ summary.completed_records+'/'+summary.records;
+ $('redrawn').textContent=summary.regenerated_count;
+ $('cost').textContent='$'+summary.total_cost_usd.toFixed(5);
+ $('rate').textContent=percentage.toFixed(0)+'%';
+ $('wall').textContent=summary.actual_wall_min+' minutes';
+ $('total').textContent='$'+summary.total_cost_usd.toFixed(6);
+ $('unit').textContent='$'+
+ (summary.total_cost_usd/summary.completed_records).toFixed(6);
+
+ $('passBar').style.width=percentage+'%';
+ $('retryBar').style.width=(100-percentage)+'%';
+ $('passLabel').textContent='● '+passed+' PASS';
+ $('retryLabel').textContent='● '+(count-passed)+' RETRY';
+
+ reviews.forEach((r,i)=>{
+ const number=String(i+1).padStart(2,'0');
+
+ const b=document.createElement('button');
+ b.textContent=number;
+ b.dataset.index=i;
+ b.onclick=()=>selectImage(i);
+ $('numbers').append(b);
+
+ const thumb=document.createElement('button');
+ thumb.className='thumb';
+ thumb.dataset.index=i;
+ thumb.dataset.verdict=r.verdict;
+
+ const img=document.createElement('img');
+ img.src='images/'+r.id+'.png';
+ img.alt=gifts[i];
+
+ const label=document.createElement('span');
+ label.textContent=number+' · '+r.verdict;
+ label.className=r.verdict==='PASS'?'green':'red';
+
+ thumb.append(img,label);
+ thumb.onclick=()=>{
+ selectImage(i);
+ $('numbers').scrollIntoView({behavior:'smooth'});
+ };
+
+ $('gallery').append(thumb);
+
+ const box=document.createElement('div');
+ const crop=document.createElement('div');
+ crop.className='crop';
+ crop.style.backgroundImage=`url("images/${r.id}.png")`;
+
+ const caption=document.createElement('small');
+ const detected=r.reasons.some(
+ x=>/signature|watermark/i.test(x)
+ );
+
+ caption.textContent=number+' · '+
+ (detected?'Flagged':'Not flagged');
+ caption.className=detected?'gold':'blue';
+
+ box.append(crop,caption);
+ $('crops').append(box);
+ });
+
+ $('status').hidden=true;
+ $('content').hidden=false;
+
+ selectImage(6);
+}
+
+document.addEventListener('keydown',e=>{
+ if($('modal').open)return;
+ if(e.key==='ArrowRight')selectImage((current+1)%10);
+ if(e.key==='ArrowLeft')selectImage((current+9)%10);
+});
+
+init().catch(e=>{
+ $('status').textContent='Loading error: '+e.message;
+});
+</script>
+</body>
+</html>

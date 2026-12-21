@@ -1,0 +1,204 @@
+{
+  "before": {
+    "k01": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k01/illustration.png",
+      "sha256": "373a1e46f9542007c0f5481edaeee6bb137b8a8b9f31fec0402a869d93048fb3",
+      "last_modified": "2026-12-21T18:28:41+00:00"
+    },
+    "k02": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k02/illustration.png",
+      "sha256": "da022d11a7853fc2f8d26e297d7da965387c4e949d2573b77710f6298f967b3f",
+      "last_modified": "2026-12-21T18:28:42+00:00"
+    },
+    "k03": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k03/illustration.png",
+      "sha256": "20d7100fe9aaa4fe0fc048f361566498dfc4f794eef73d08937491b7e53e2d79",
+      "last_modified": "2026-12-21T18:28:43+00:00"
+    },
+    "k04": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k04/illustration.png",
+      "sha256": "6367fe820bcc19c5f48165fee2a325e603c198e7ff981c6fb91d14d09e93b1e3",
+      "last_modified": "2026-12-21T18:28:44+00:00"
+    },
+    "k05": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k05/illustration.png",
+      "sha256": "be3af747a3fd15c4b6aba0d486ed89fe55efb5e73a8cc7b78b77bce3261515ee",
+      "last_modified": "2026-12-21T18:28:44+00:00"
+    }
+  },
+  "after": {
+    "k01": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k01/illustration.png",
+      "sha256": "373a1e46f9542007c0f5481edaeee6bb137b8a8b9f31fec0402a869d93048fb3",
+      "last_modified": "2026-12-21T18:28:41+00:00"
+    },
+    "k02": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k02/illustration.png",
+      "sha256": "da022d11a7853fc2f8d26e297d7da965387c4e949d2573b77710f6298f967b3f",
+      "last_modified": "2026-12-21T18:28:42+00:00"
+    },
+    "k03": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k03/illustration.png",
+      "sha256": "20d7100fe9aaa4fe0fc048f361566498dfc4f794eef73d08937491b7e53e2d79",
+      "last_modified": "2026-12-21T18:28:43+00:00"
+    },
+    "k04": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k04/illustration.png",
+      "sha256": "6367fe820bcc19c5f48165fee2a325e603c198e7ff981c6fb91d14d09e93b1e3",
+      "last_modified": "2026-12-21T18:28:44+00:00"
+    },
+    "k05": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k05/illustration.png",
+      "sha256": "be3af747a3fd15c4b6aba0d486ed89fe55efb5e73a8cc7b78b77bce3261515ee",
+      "last_modified": "2026-12-21T18:28:44+00:00"
+    }
+  },
+  "resumed": {
+    "k06": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k06/illustration.png",
+      "sha256": "fbcc487d863f052c1cdddc12066b3a808d549cf6961063b55f2d947241f261c8",
+      "last_modified": "2026-12-21T18:36:44+00:00"
+    },
+    "k07": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k07/illustration.png",
+      "sha256": "fc06a644b3e435b9398b4de5e696a20cd137445b21932f10fd5684b566322499",
+      "last_modified": "2026-12-21T18:36:45+00:00"
+    },
+    "k08": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k08/illustration.png",
+      "sha256": "a44057514eb350f47995f699b4f6ca95550c7e49e60d57a19eb882cf84c22d7c",
+      "last_modified": "2026-12-21T18:36:46+00:00"
+    },
+    "k09": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k09/illustration.png",
+      "sha256": "a78224a4e34cb75ae079e7eecff5954d029f6bb4e61c1abf75e2abca6c7bf0ea",
+      "last_modified": "2026-12-21T18:36:46+00:00"
+    },
+    "k10": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k10/illustration.png",
+      "sha256": "cd668703c46c3adf963a4a5573eaccefb6fd7b0da14bdb8963174f695cc9e529",
+      "last_modified": "2026-12-21T18:36:47+00:00"
+    },
+    "k11": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k11/illustration.png",
+      "sha256": "48c9c0aeacc058260be29523280fd6e81ab8e30e934bc2098753ba77853a9869",
+      "last_modified": "2026-12-21T18:36:48+00:00"
+    },
+    "k12": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k12/illustration.png",
+      "sha256": "be641288c7ed84e96269a71e17b9091972e7ae0c77eaf2d5320041503803435b",
+      "last_modified": "2026-12-21T18:36:49+00:00"
+    },
+    "k13": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k13/illustration.png",
+      "sha256": "4db7dadd4e461e8b8eef9018e4b844379f5a3eda27cbd7d0cc093dbd5e3c6918",
+      "last_modified": "2026-12-21T18:36:49+00:00"
+    },
+    "k14": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k14/illustration.png",
+      "sha256": "f5063c9cfd85e5d4ce621b597465ce512ba7a34a098410015efff56c95e906a5",
+      "last_modified": "2026-12-21T18:36:50+00:00"
+    },
+    "k15": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k15/illustration.png",
+      "sha256": "56533f7d1c7d83debc5a3171cb1ca3e156338bddbb6262ac907b0b8921ab5000",
+      "last_modified": "2026-12-21T18:36:51+00:00"
+    },
+    "k16": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k16/illustration.png",
+      "sha256": "5f32bf03905474531ddc245321ac4004c62e2ead88bcf3e95625f018726bbbd8",
+      "last_modified": "2026-12-21T18:36:52+00:00"
+    },
+    "k17": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k17/illustration.png",
+      "sha256": "288a6883fd491c78ba3614a5b19c13c840d49451d162034afa52d752ee009819",
+      "last_modified": "2026-12-21T18:36:52+00:00"
+    },
+    "k18": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k18/illustration.png",
+      "sha256": "cac76eea663cec44403cd5c3e1a87a48c4e6f98b9a3e655c9a0ff2b7b378f845",
+      "last_modified": "2026-12-21T18:36:53+00:00"
+    },
+    "k19": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k19/illustration.png",
+      "sha256": "4615396c30479e0381cae5a62afdf65e6d35c03fcd9680273d3c4d488c3e2182",
+      "last_modified": "2026-12-21T18:36:54+00:00"
+    },
+    "k20": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k20/illustration.png",
+      "sha256": "4764788d0510a61c07913c9a1ac1d02426180a744ced553610a08a13562108f7",
+      "last_modified": "2026-12-21T18:36:55+00:00"
+    },
+    "k21": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k21/illustration.png",
+      "sha256": "f1779667d391fcf3dad50a16076c8c6ce08da51e1285da578934ac4ebbd2e674",
+      "last_modified": "2026-12-21T18:36:55+00:00"
+    },
+    "k22": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k22/illustration.png",
+      "sha256": "66f813000d5f64472ac9afde1595f0f761c18300dbdb09378346110955b45fb4",
+      "last_modified": "2026-12-21T18:36:56+00:00"
+    },
+    "k23": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k23/illustration.png",
+      "sha256": "1e364753bccde511a79aa556200a92314927242588bece8db463ec651e20f477",
+      "last_modified": "2026-12-21T18:36:57+00:00"
+    },
+    "k24": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k24/illustration.png",
+      "sha256": "5374fc8d6d4d045dfb916214035162fa030f8aea183ab11a35fe8d6ab0035a6a",
+      "last_modified": "2026-12-21T18:36:58+00:00"
+    },
+    "k25": {
+      "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k25/illustration.png",
+      "sha256": "0cfc218d6aecf721b453d7c742983e971505ba28a8f32750f1863e17f50de7d7",
+      "last_modified": "2026-12-21T18:36:58+00:00"
+    }
+  },
+  "state": {
+    "started": "2026-12-21T18:22:15.111248+00:00",
+    "jobs": {
+      "first": "aijob-e00mqc2dxs8t6yr957",
+      "resume": "aijob-e00eybr1hmypbx60mh"
+    },
+    "completed_before_interruption": [
+      "k01",
+      "k02",
+      "k03",
+      "k04",
+      "k05"
+    ],
+    "generated_on_resume": [
+      "k06",
+      "k07",
+      "k08",
+      "k09",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17",
+      "k18",
+      "k19",
+      "k20",
+      "k21",
+      "k22",
+      "k23",
+      "k24",
+      "k25"
+    ],
+    "regenerated_count": 0,
+    "spot_rate": 0.85,
+    "first_state": "CANCELLED",
+    "first_stopped": "2026-12-21T18:30:11.154475+00:00",
+    "resume_started": "2026-12-21T18:30:12.388119+00:00",
+    "resume_state": "COMPLETED",
+    "resume_finished": "2026-12-21T18:37:10.612252+00:00",
+    "originals_unchanged": true,
+    "completed_records": 25,
+    "recovery_verified": true
+  }
+}

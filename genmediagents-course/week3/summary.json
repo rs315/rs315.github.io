@@ -1,0 +1,44 @@
+{
+  "records": 200,
+  "completed_records": 25,
+  "outcome": "acceptance_rate_below_minimum",
+  "job_ids": [
+    "aijob-e00mqc2dxs8t6yr957",
+    "aijob-e00eybr1hmypbx60mh"
+  ],
+  "peak_parallel_jobs": 1,
+  "actual_wall_min": 20.333,
+  "total_cost_usd": 0.21203,
+  "accepted_illustrations": 1,
+  "reviewed_illustrations": 10,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "generated_on_resume": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "regenerated_count": 0
+}

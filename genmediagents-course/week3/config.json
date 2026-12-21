@@ -1,0 +1,13 @@
+{
+    "run_id": "sokunov-hw3-run01",
+    "records": 200,
+    "group_size": 25,
+    "max_parallel_jobs": 1,
+    "pause_after": 5,
+    "budget_usd": 10,
+    "deadline_minutes": 180,
+    "minimum_pass_rate": 0.40,
+    "minimum_reviews_before_check": 10,
+    "region": "eu-north1",
+    "bucket": "sokunov-media-week2-2026"
+}

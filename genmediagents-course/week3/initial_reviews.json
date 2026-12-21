@@ -1,0 +1,149 @@
+[
+  {
+    "id": "k01",
+    "name": "Emma",
+    "job_id": "aijob-e00mqc2dxs8t6yr957",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k01/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 148,
+    "image_sha256": "373a1e46f9542007c0f5481edaeee6bb137b8a8b9f31fec0402a869d93048fb3",
+    "reasons": [
+      "The child is *using* a telescope, not *receiving* one. The brief specifically asks for the child to be receiving the gift.",
+      "The scene is snowy, but not a 'beautiful snowy garden' - it's more of a snowy forest.",
+      "There is a signature in the bottom right corner, which is a watermark."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be in the act of *receiving* the telescope, perhaps from an unseen giver, or with it still in a gift box. Add 'garden' to the description to emphasize the setting. Add 'no signature' to the 'Must not show' list."
+  },
+  {
+    "id": "k02",
+    "name": "Lucas",
+    "job_id": "aijob-e00mqc2dxs8t6yr957",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k02/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 466,
+    "tokens_out": 150,
+    "image_sha256": "da022d11a7853fc2f8d26e297d7da965387c4e949d2573b77710f6298f967b3f",
+    "reasons": [
+      "There is a signature visible in the bottom right corner of the image, which is a watermark and violates the 'Must not show' condition."
+    ],
+    "fix": "Add 'no signature' to the prompt. Revised prompt: \"Storybook scene: A whimsical children's storybook illustration of one happy 5-year-old child receiving a wooden train set in a cozy festive living room. The gift, a wooden train set, is prominently visible and clearly recognizable in the foreground. Warm golden lighting, rich colors, charming hand-painted watercolor, joyful festive atmosphere, natural anatomy, detailed composition. No text, no letters, no logos, no watermarks, no signature.\" "
+  },
+  {
+    "id": "k03",
+    "name": "Noah",
+    "job_id": "aijob-e00mqc2dxs8t6yr957",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k03/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 462,
+    "tokens_out": 228,
+    "image_sha256": "20d7100fe9aaa4fe0fc048f361566498dfc4f794eef73d08937491b7e53e2d79",
+    "reasons": [
+      "The child is receiving the gift *from* a robot, not *receiving* a robot kit. The prompt specifically asks for the child to receive a robot *kit*.",
+      "The robot kit is not prominently visible. It's being held by the robot and is partially obscured.",
+      "There is a signature in the bottom right corner, which is a watermark."
+    ],
+    "fix": "Rewrite the prompt to emphasize the child receiving a box containing a robot kit, and to ensure the kit is clearly visible. Add 'no signature' to the 'Must not show' list. \n\nNew Prompt: Storybook scene: A whimsical children's storybook illustration of one happy 9-year-old child receiving a robot kit in a magical winter forest. The gift, a robot kit *in a box*, is prominently visible and clearly recognizable in the foreground. Warm golden lighting, rich colors, charming hand-painted watercolor, joyful festive atmosphere, natural anatomy, detailed composition. No text, no letters, no logos, no watermarks, no signature."
+  },
+  {
+    "id": "k04",
+    "name": "Sofia",
+    "job_id": "aijob-e00mqc2dxs8t6yr957",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k04/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 463,
+    "tokens_out": 187,
+    "image_sha256": "6367fe820bcc19c5f48165fee2a325e603c198e7ff981c6fb91d14d09e93b1e3",
+    "reasons": [
+      "There is a signature in the bottom right corner, which is a watermark and violates the 'Must not show' condition.",
+      "The paint set is inside a gift box, making it less prominently visible and less clearly recognizable as a paint set."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signature' and 'the paint set should be open and visible, not inside a box'. For example: 'Storybook scene: A whimsical children's storybook illustration of one happy 6-year-old child receiving an *open* paint set in a beautifully decorated Christmas village. The paint set is prominently visible and clearly recognizable in the foreground. Warm golden lighting, rich colors, charming hand-painted watercolor, joyful festive atmosphere, natural anatomy, detailed composition. No text, no letters, no logos, no watermarks, *no signature*.'"
+  },
+  {
+    "id": "k05",
+    "name": "Mika",
+    "job_id": "aijob-e00mqc2dxs8t6yr957",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/first/cards/k05/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 462,
+    "tokens_out": 59,
+    "image_sha256": "be3af747a3fd15c4b6aba0d486ed89fe55efb5e73a8cc7b78b77bce3261515ee",
+    "reasons": [
+      "There is a signature visible in the bottom right corner of the image, which violates the 'Must not show' rule."
+    ],
+    "fix": "Add 'no signature' to the negative prompt to prevent the inclusion of artist signatures."
+  },
+  {
+    "id": "k06",
+    "name": "Aino",
+    "job_id": "aijob-e00eybr1hmypbx60mh",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k06/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 462,
+    "tokens_out": 175,
+    "image_sha256": "fbcc487d863f052c1cdddc12066b3a808d549cf6961063b55f2d947241f261c8",
+    "reasons": [
+      "The child is receiving a gift that is a wrapped present, not a plush reindeer as requested.",
+      "The reindeer in the image is a real reindeer, not a plush toy."
+    ],
+    "fix": "Rewrite the prompt to specifically request a plush reindeer being *given to* the child, and emphasize the toy-like quality of the reindeer. For example: \"Storybook scene: A whimsical children's storybook illustration of one happy 4-year-old child *being given* a plush reindeer in a sparkling winter wonderland. The gift, a plush reindeer *toy*, is prominently visible and clearly recognizable in the foreground. Warm golden lighting, rich colors, charming hand-painted watercolor, joyful festive atmosphere, natural anatomy, detailed composition. No text, no letters, no logos, no watermarks.\" "
+  },
+  {
+    "id": "k07",
+    "name": "Oliver",
+    "job_id": "aijob-e00eybr1hmypbx60mh",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k07/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 465,
+    "tokens_out": 16,
+    "image_sha256": "fc06a644b3e435b9398b4de5e696a20cd137445b21932f10fd5684b566322499",
+    "reasons": [],
+    "fix": ""
+  },
+  {
+    "id": "k08",
+    "name": "Freya",
+    "job_id": "aijob-e00eybr1hmypbx60mh",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k08/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 160,
+    "image_sha256": "a44057514eb350f47995f699b4f6ca95550c7e49e60d57a19eb882cf84c22d7c",
+    "reasons": [
+      "The prompt asks for a child *receiving* ice skates, but the illustration shows a child *wearing* ice skates and pulling a pair. The gift exchange is missing.",
+      "The prompt specifies the gift should be prominently visible in the foreground. While the skates are visible, they are on the child's feet and not presented as a gift.",
+      "There is a signature in the bottom right corner which is a watermark."
+    ],
+    "fix": "Revise the prompt to explicitly state the child is being *given* the ice skates, perhaps by a partially visible figure. Add 'a gift box with ice skates' to the prompt and emphasize 'in the foreground'. Add 'no signature' to the 'Must not show' section."
+  },
+  {
+    "id": "k09",
+    "name": "Leo",
+    "job_id": "aijob-e00eybr1hmypbx60mh",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k09/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 88,
+    "image_sha256": "a78224a4e34cb75ae079e7eecff5954d029f6bb4e61c1abf75e2abca6c7bf0ea",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image, which is a watermark and violates the 'Must not show' condition."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signature' or 'no artist signature' in the 'Must not show' section. For example: 'Must not show: lettering, logos, watermarks, signatures.'"
+  },
+  {
+    "id": "k10",
+    "name": "Isla",
+    "job_id": "aijob-e00eybr1hmypbx60mh",
+    "key": "runs/03-batch-media-generation-at-scale/sokunov-hw3-run01/resume/cards/k10/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 463,
+    "tokens_out": 194,
+    "image_sha256": "cd668703c46c3adf963a4a5573eaccefb6fd7b0da14bdb8963174f695cc9e529",
+    "reasons": [
+      "There is a signature/watermark in the bottom right corner of the image.",
+      "The child is reading the book, not *receiving* it. The prompt asks for the child to be in the act of receiving the book, implying someone is giving it to them."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signature' or 'no artist signature'. Also, change the prompt to 'A whimsical children's storybook illustration of one happy 8-year-old child *being given* a storybook in a cozy festive living room. Another person should be partially visible handing the book to the child. The gift, a storybook, is prominently visible and clearly recognizable in the foreground. Warm golden lighting, rich colors, charming hand-painted watercolor, joyful festive atmosphere, natural anatomy, detailed composition. No text, no letters, no logos, no watermarks."
+  }
+]
