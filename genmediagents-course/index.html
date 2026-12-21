@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Production AI Agents | Roman Sokunov</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#080e1a;color:#edf4ff;
+font:16px/1.6 system-ui,sans-serif
+}
+main{max-width:1160px;margin:auto;padding:40px 24px}
+header{padding:60px 0;border-bottom:1px solid #253650}
+.label{
+color:#41e4ac;font-size:12px;
+font-weight:700;letter-spacing:3px
+}
+h1{
+font-size:clamp(36px,6vw,72px);
+line-height:1.08;letter-spacing:-2px;margin:24px 0
+}
+h1 span{color:#41e4ac}
+p{color:#a5b8d2}
+.author{font-size:20px;font-weight:600}
+.grid{
+display:grid;grid-template-columns:repeat(2,1fr);
+gap:24px;margin:36px 0
+}
+.card{
+background:#111c2f;border:1px solid #253650;
+border-radius:18px;overflow:hidden;
+transition:.25s;display:flex;flex-direction:column
+}
+.card:hover{
+transform:translateY(-4px);
+border-color:#41e4ac
+}
+.preview{
+display:flex;height:230px;overflow:hidden;
+background:#17243a
+}
+.preview img{
+width:50%;height:100%;
+object-fit:cover;flex-shrink:0
+}
+.content{
+padding:26px;display:flex;
+flex-direction:column;flex:1
+}
+h2{font-size:25px;line-height:1.25;margin:14px 0}
+.badge{
+font-size:11px;letter-spacing:1px;
+font-weight:700;color:#41e4ac
+}
+.metrics{
+display:flex;gap:22px;flex-wrap:wrap;
+margin:20px 0
+}
+.metrics strong{
+display:block;color:#6eb6ff;font-size:24px
+}
+.metrics small{color:#a5b8d2}
+.links{
+display:flex;gap:12px;flex-wrap:wrap;
+margin-top:auto;padding-top:20px
+}
+a{
+text-decoration:none;color:#6eb6ff
+}
+.button{
+background:#41e4ac;color:#071b19;
+padding:11px 18px;font-weight:600;
+border-radius:8px;display:inline-block
+}
+.secondary{
+border:1px solid #395274;
+padding:11px 18px;border-radius:8px
+}
+.button:hover{background:#80f4cb}
+.secondary:hover{border-color:#6eb6ff}
+footer{
+margin-top:50px;border-top:1px solid #253650;
+padding:28px 0;color:#91a5c1;font-size:14px
+}
+@media(max-width:750px){
+.grid{grid-template-columns:1fr}
+header{padding:30px 0}
+.preview{height:190px}
+}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+<div class="label">DATATALKS.CLUB · NEBIUS · 2026</div>
+<h1>Production AI Agents<br>
+<span>for Generative Media</span></h1>
+
+<p class="author">Roman Sokunov</p>
+
+<p>A collection of hands-on experiments exploring serverless
+GPU inference, multimodal AI agents, automated evaluation
+and production workflows for generative media.</p>
+
+<div class="links">
+<a class="secondary"
+href="https://github.com/rs315/rs315.github.io/tree/main/genmediagents-course">
+GitHub Repository ↗</a>
+
+<a class="secondary"
+href="https://datatalks.club/courses/production-ai-agents-generative-media">
+Official Course ↗</a>
+</div>
+</header>
+
+<div class="grid">
+
+<article class="card">
+<div class="preview">
+<img src="week1/image_01.png" alt="Python illustration">
+<img src="week1/image_05.png" alt="Generated Python artwork">
+</div>
+<div class="content">
+<div class="badge">WEEK 01 · GPU MEDIA WORKER</div>
+<h2>Serverless Image Generation</h2>
+
+<p>Generating educational illustrations with Z-Image-Turbo
+on NVIDIA B300. Measuring inference latency, cold starts
+and projected generation costs.</p>
+
+<div class="metrics">
+<div><strong>10</strong><small>Images</small></div>
+<div><strong>1.42s</strong><small>Median latency</small></div>
+<div><strong>1024²</strong><small>Resolution</small></div>
+</div>
+
+<div class="links">
+<a class="button"
+href="https://github.com/rs315/rs315.github.io/tree/main/genmediagents-course/week1">
+View project →</a>
+<a class="secondary" href="week1/image_01.png">Sample image</a>
+</div>
+</div>
+</article>
+
+<article class="card">
+<div class="preview">
+<img src="week1/image_04.png" alt="Before AI review">
+<img src="week2/python_agent/after/images/image_04.png"
+alt="After AI review">
+</div>
+<div class="content">
+<div class="badge">WEEK 02 · MEDIA AGENT</div>
+<h2>AI Judge & Feedback Loop</h2>
+
+<p>An interactive experiment measuring how AI-generated
+feedback improves educational illustrations through
+automated prompt refinement and regeneration.</p>
+
+<div class="metrics">
+<div><strong>16.1</strong><small>Before</small></div>
+<div><strong>83.1</strong><small>After</small></div>
+<div><strong>80%</strong><small>Approval rate</small></div>
+</div>
+
+<div class="links">
+<a class="button" href="week2/">Interactive gallery →</a>
+<a class="secondary"
+href="https://github.com/rs315/rs315.github.io/tree/main/genmediagents-course/week2">
+Source code ↗</a>
+</div>
+</div>
+</article>
+
+</div>
+
+<footer>
+Roman Sokunov · 2026<br>
+Production AI Agents for Generative Media<br>
+DataTalks.Club · Nebius
+</footer>
+
+</main>
+</body>
+</html>
